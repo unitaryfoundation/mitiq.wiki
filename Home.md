@@ -10,13 +10,14 @@ Welcome to the mitiq wiki!
 - Probabilistic Error Correction (PEC)
 - Dynamical decoupling
 - Non-Markovian noise mitigation
+- Subspace expansions
 
 ### QEM techniques: implementation
 - **Current**: ZNE with linear and nonlinear methods in `mitiq.zne`+`mitiq.factories`. Unitary Folding in `mitiq.folding`. 
 - **Future**: PEC
 ### Integrations / APIs
 - Current integrations: Cirq, Qiskit (Terra, Aer, Aqua), PyQuil
-- Possible future integrations: QuTiP: via Qasm, interfacing with QubitCircuit, integrating with `qutip.qip.device.Processor` for pulse-level control
+- Possible future integrations: QuTiP: via Qasm, interfacing with QubitCircuit, integrating with `qutip.qip.device.Processor` for pulse-level control. `Qiskit.Ignis`? `OpenPulse`?
 
 ### Infrastructure
 - Smooth tests for PyQuil and other APIs. 
@@ -29,7 +30,7 @@ Welcome to the mitiq wiki!
 
 ### Milestones (detailed summary)
 - Milestone 1: first release.
-- Milestone 2: increase number of mitiq-examples, more back-ends, integration with qutip, software design 
+- Milestone 2: increase number of mitiq-examples, more back-ends, integration with qutip, software design discussions and decisions, (angle sampling?)
 - Milestone 3/4: [public?] readthedocs website, my-binder examples. Further integrations with back-ends as they become available, and purpose specific-tools. For example: with [`Krotov`](https://qucontrol.github.io/krotov/v1.1.0/) for optimal control, with [`pyGSTi`]( https://www.pygsti.info/).
 
 ### Personal commitments / ideas
