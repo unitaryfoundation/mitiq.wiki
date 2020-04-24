@@ -7,13 +7,13 @@ Welcome to the mitiq wiki!
 
 ### High-level topics: QEM
 - Zero-noise extrapolation
-- Probabilistic Error Correction
+- Probabilistic Error Correction (PEC)
 - Dynamical decoupling
 - Non-Markovian noise mitigation
 
 ### QEM techniques: implementation
 - **Current**: ZNE with linear and nonlinear methods in `mitiq.zne`+`mitiq.factories`. Unitary Folding in `mitiq.folding`. 
-- **Future**: 
+- **Future**: PEC
 ### Integrations / APIs
 - Current integrations: Cirq, Qiskit (Terra, Aer, Aqua), PyQuil
 - Possible future integrations: QuTiP: via Qasm, interfacing with QubitCircuit, integrating with `qutip.qip.device.Processor` for pulse-level control
