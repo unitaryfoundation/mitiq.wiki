@@ -1,0 +1,51 @@
+Welcome to the mitiq wiki!
+
+## Mitiq Roadmap
+
+### High-level topics: Code
+- Binary
+
+### High-level topics: QEM
+- Zero-noise extrapolation
+- Probabilistic Error Correction
+- Dynamical decoupling
+- Non-Markovian noise mitigation
+
+### QEM techniques: implementation
+- **Current**: ZNE with linear and nonlinear methods in `mitiq.zne`+`mitiq.factories`. Unitary Folding in `mitiq.folding`. 
+- **Future**: 
+### Integrations / APIs
+- Current integrations: Cirq, Qiskit (Terra, Aer, Aqua), PyQuil
+- Possible future integrations: QuTiP: via Qasm, interfacing with QubitCircuit, integrating with `qutip.qip.device.Processor` for pulse-level control
+
+### Infrastructure
+- Smooth tests for PyQuil and other APIs. 
+- Decide if we want intermediate-representation
+### Documentation 
+- Once public, host website (e.g., with readthedocs) 
+- Enhance the knowledge-base for the documentation (with Sphinx) and consider a Jupyter Book.
+- Add cloud access with MyBinder, useful for talks and jump-start usage. Include Jupyter Labs together with Jupyter Notebooks 
+- Sphinx-Gallery
+
+### Milestones (detailed summary)
+- Milestone 1: first release.
+- Milestone 2: increase number of mitiq-examples, more back-ends, integration with qutip, software design 
+- Milestone 3/4: [public?] readthedocs website, my-binder examples. Further integrations with back-ends as they become available, and purpose specific-tools. For example: with [`Krotov`](https://qucontrol.github.io/krotov/v1.1.0/) for optimal control, with [`pyGSTi`]( https://www.pygsti.info/).
+
+### Personal commitments / ideas
+
+#### Andrea
+
+#### Nathan
+- QuTiP integration: existing fearures + non-Markovian solvers + upcoming GSoC projects
+- (Nathan + ...): Explore integration with non-quantum libraries for native statistical tools and visualization: 
+[`scikit-learn`](https://scikit-learn.org/stable/), [`seaborn`](https://seaborn.pydata.org/)
+- Collective noise
+#### Ryan
+...
+#### Will
+...
+#### Tudor
+...
+#### Yousef
+...
