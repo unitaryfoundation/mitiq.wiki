@@ -34,9 +34,10 @@ Welcome to the mitiq wiki!
 - Sphinx-Gallery
 
 ### Milestones (detailed summary)
-- Milestone 1: first release.
-- Milestone 2: increase number of mitiq-examples, more back-ends, integration with qutip, software design discussions and decisions, (angle sampling?)
-- Milestone 3/4: [public?] readthedocs website, my-binder examples. Further integrations with back-ends as they become available, and purpose specific-tools. For example: with [`Krotov`](https://qucontrol.github.io/krotov/v1.1.0/) for optimal control, with [`pyGSTi`]( https://www.pygsti.info/).
+- Milestone 1: Basic alpha functionality. Read for alpha testing.
+- Milestone 2: TBD
+    - Potential: increase number of mitiq-examples, more back-ends, integration with qutip, software design discussions and decisions, (angle sampling?)
+- Future milestones TBD: [public?] readthedocs website, my-binder examples. Further integrations with back-ends as they become available, and purpose specific-tools. For example: with [`Krotov`](https://qucontrol.github.io/krotov/v1.1.0/) for optimal control, with [`pyGSTi`]( https://www.pygsti.info/).
 
 ### Personal commitments / ideas
 
