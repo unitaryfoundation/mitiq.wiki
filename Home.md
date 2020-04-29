@@ -16,8 +16,13 @@ Welcome to the mitiq wiki!
 - **Current**: ZNE with linear and nonlinear methods in `mitiq.zne`+`mitiq.factories`. Unitary Folding in `mitiq.folding`. 
 - **Future**: PEC
 ### Integrations / APIs
-- Current integrations: Cirq, Qiskit (Terra, Aer, Aqua), PyQuil
-- Possible future integrations: QuTiP: via Qasm, interfacing with QubitCircuit, integrating with `qutip.qip.device.Processor` for pulse-level control. `Qiskit.Ignis`? `OpenPulse`?
+- Current integrations: Cirq, Qiskit (Terra, Aer, Aqua), PyQuil (WIP)
+- Possible future integrations: 
+    - QuTiP: via Qasm, interfacing with QubitCircuit, integrating with `qutip.qip.device.Processor` for pulse-level control. `Qiskit.Ignis`? `OpenPulse`? 
+    - Q#
+    - AWS Braket
+    - XaCC / other DoE ARQC projects
+    - Other hardware providers: IonQ, Quantum Circuit Inc, ApexQubit, Pasqal, DoE testbeds
 
 ### Infrastructure
 - Smooth tests for PyQuil and other APIs. 
