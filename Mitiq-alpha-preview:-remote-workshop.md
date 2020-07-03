@@ -1,4 +1,4 @@
-On June 24th, 2020 at 2:30pm EST the Technical Team at Unitary Fund (Unitary Labs) held an interactive remote workshop on quantum error mitigation as a preview of `mitiq` alpha release. 
+On June 24th, 2020 at 2:30pm EST the Technical Team at [Unitary Fund](http://unitary.fund/) (Unitary Labs) held an interactive remote workshop on quantum error mitigation as a preview of `mitiq` alpha release. 
 
 ### Agenda
 - Introduction to quantum error mitigation with `mitiq` (20 minutes)
@@ -16,7 +16,7 @@ The workshop duration is 90 minutes, including breaks. In this workshop, attende
 There is no need to install any software, as all computation will be hosted online, clicking a link from your Internet browser (notebooks hosted on a server with Jupyterhub). Video-chat will come alongside with the Jupyter link and shared screen.
 
 
-Video chat on ​Zoom​ + JupyterHub ​link​ to run code on the cloud using a persistent account in a hosted environment with Jupyter Lab IDE as default. The virtual machine on the server has `mitiq` v. 0.1a1 installed as well as its dependencies. 
+Video chat on ​Zoom​ + JupyterHub ​link​ to run code on the cloud using a persistent account in a hosted environment with Jupyter Lab IDE as default. The virtual machine on the server has `mitiq` v. 0.1a1 installed as well as its dependencies. Unitary Fund implemented [The Littlest Jupyter Hub](http://tljh.jupyter.org/en/latest/index.html), with persistent accounts active and available for participants up to one month after the workshop. 
 
 
 ### About Quantum Error Mitigation
