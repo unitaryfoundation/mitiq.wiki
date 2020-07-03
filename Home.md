@@ -29,6 +29,7 @@ Welcome to the mitiq wiki!
 - Decide if we want intermediate-representation
 ### Documentation 
 - Once public, host website (e.g., with readthedocs) 
+- [JupyterHub](https://github.com/unitaryfund/mitiq/wiki/Mitiq-alpha-preview:-remote-workshop)
 - Enhance the knowledge-base for the documentation (with Sphinx) and consider a Jupyter Book.
 - Add cloud access with MyBinder, useful for talks and jump-start usage. Include Jupyter Labs together with Jupyter Notebooks 
 - Sphinx-Gallery
