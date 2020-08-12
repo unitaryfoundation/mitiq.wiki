@@ -24,7 +24,17 @@ Quantum error mitigation​ is a series of techniques aimed at reducing the impa
     
 
 ### Attendees
-Alex McCaskey (ORNL); Colin J Trout, Dave Claver, Kevin Schultz and Gregory Quiroz (Johns Hopkins); Jessica Pointing and Yousef Hindy (Stanford); Hannah Sukin Sim (Harvard & Zapata Computing Inc.); Peter Karalekas; Roger Luo (IQC Waterloo, Perimeter Institute).
+Alex McCaskey (ORNL); 
+
+Colin J Trout, Dave Claver, Kevin Schultz and Gregory Quiroz (Johns Hopkins); 
+
+Jessica Pointing and Yousef Hindy (Stanford); 
+
+Hannah Sukin Sim (Harvard & Zapata Computing Inc.); 
+
+Peter Karalekas; 
+
+Roger Luo (IQC Waterloo, Perimeter Institute).
 
 ### Workshop Organizers
 The Technical Team at Unitary Fund: Andrea Mari, Nathan Shammah, Ryan LaRose, and Will Zeng. 
