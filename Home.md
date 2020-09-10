@@ -17,5 +17,6 @@ Welcome to the mitiq wiki!
     - QuTiP
     - OpenPulse.
 
-### Workshops 
-- [JupyterHub-based Alpha preview](https://github.com/unitaryfund/mitiq/wiki/Mitiq-alpha-preview:-remote-workshop)
+### Talks and Events 
+- Workshops: [JupyterHub-based Alpha preview](https://github.com/unitaryfund/mitiq/wiki/Mitiq-alpha-preview:-remote-workshop)
+- [List of Talks](https://github.com/unitaryfund/mitiq/wiki/Mitiq-Talks-and-Events).
