@@ -9,6 +9,5 @@ A list of talks and events where Mitiq is being illustrated to the research comm
 - September 23-24, 2020: [IWQC](https://quantum.sv/)
 - September 28th-ish, 2020: [application made] [YIQIS 2020 Conference](https://agenda.infn.it/e/yiqis2020)
 - Fall: [TBD] Mitiq AMA/Open Session (Twitch/Zoom)
-- November 11, 2020: [application made] SC20 Workshop on quantum computing software
 
 Should a date and event be added to the list? Are you and your research group interested in knowing more? Do not hesitate to get contact with the Unitary Labs team at info@unitary.fund.
