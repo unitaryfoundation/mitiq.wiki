@@ -6,7 +6,8 @@ A list of talks and events where Mitiq is being illustrated to the research comm
 - September 9nd, 2020: XaCC <> Mitiq @ ORNL
 - September 11th, 2020: IBM research
 - September 23-24, 2020: [IWQC](https://quantum.sv/)
-- September 30th, 2020: [Quantum Conversations](https://quantum.sv/). Open to all. Attendees need to fill out a RSVP.
+- September 28th, 2020: [YIQIS](https://agenda.infn.it/event/23347/)
+- September 30th, 2020: [Quantum Conversations](https://quantum.sv/). Open to all. Attendees need to fill out a [RSVP](https://quantum.sv/post/629388143394734080/quantum-conversations-iv-september-30-910am).
 
 - Fall: [TBD] Mitiq AMA/Open Session (Twitch/Zoom)
 
