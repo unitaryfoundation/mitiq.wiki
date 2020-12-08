@@ -13,6 +13,6 @@ A list of talks and events where Mitiq is being illustrated to the research comm
 - December 8th, 2020: 3:00pm UTC: Talk to Chalmers University of Technology (Host: Anton Frisk Kockum). @rmlarose and @nathanshammah
 
 
-Join the Mitiq community for discussions and questions on Unitary Fund's Discord server, in the #mitiq channel, at [https://discord.unitary.fund].
+Join the Mitiq community for discussions and questions on Unitary Fund's Discord server, in the #mitiq channel, at [discord.unitary.fund](https://discord.unitary.fund).
 
 Should a date and event be added to the list? Are you and your research group interested in knowing more? Do not hesitate to get contact with the Unitary Labs team at info@unitary.fund.
