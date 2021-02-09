@@ -5,8 +5,12 @@ Welcome to the mitiq wiki!
 ### Error mitigation techniques:
 - **Current**: 
     - Zero-Noise Extrapolation (ZNE)
-- **Future**: 
     - Probabilistic Error Cancellation (PEC)
+- **Planned**: 
+    - Clifford Data Regression
+- **Candidates for the future (not planned)**:
+    - Error Suppression by Derangement / Virtual Distillation
+    - Dynamical Decoupling
 
 ### Integrations / APIs
 - **Current**: 
