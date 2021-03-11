@@ -9,7 +9,7 @@ Welcome to the mitiq wiki!
 - **Planned**: 
     - Clifford Data Regression
 - **Candidates for the future (not planned)**:
-    - Error Suppression by Derangement / Virtual Distillation
+    - Symmetry-based techniques, such as: Error Suppression by Derangement / Virtual Distillation
     - Dynamical Decoupling
 
 ### Integrations / APIs
