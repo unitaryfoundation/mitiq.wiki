@@ -18,6 +18,7 @@ Welcome to the mitiq wiki!
     - Qiskit
     - PyQuil
 - **Future**:
+    - PennyLane
     - QuTiP
     - OpenPulse.
 
