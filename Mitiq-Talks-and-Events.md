@@ -11,6 +11,7 @@ A list of talks and events where Mitiq is being illustrated to the research comm
 - October 14th, 2020, 8:00pm UTC: [IEEE Quantum Week](https://qce.quantum.ieee.org/paper-tracks/) Requires registration.
 - December 3rd, 2020: 7:00am UTC: Talk to Entropica Labs. @andreamari and @nathanshammah
 - December 8th, 2020: 3:00pm UTC: Talk to Chalmers University of Technology (Host: Anton Frisk Kockum). @rmlarose and @nathanshammah
+- March 15th-19th, 2021: Two talks at the APS March Meeting, Session C33 and [E33](https://meetings.aps.org/Meeting/MAR21/Session/E33).  @ryanlarose ("Methods and benchmarks for error mitigation techniques on noisy quantum computers", March 15th) and @andreamari ("Quantum error mitigation in the presence of time-correlated noise", March 16th)
 - June 22nd, 2021: Talk at the Second International workshop on Programming Languages for Quantum Computing ([PlanQC](https://pldi21.sigplan.org/home/planqc-2021)). @andreamari 
 
 Join the Mitiq community for discussions and questions on Unitary Fund's Discord server, in the #mitiq channel, at [discord.unitary.fund](https://discord.unitary.fund).
