@@ -9,6 +9,7 @@ A list of talks and events where Mitiq is being illustrated to the research comm
 - September 30th, 2020, 2:00pm UTC: [YIQIS](https://agenda.infn.it/event/23347/), Young Italian Quantum Information Science Conference. [Program](https://agenda.infn.it/event/23347/timetable/#20200930.detailed). [Event detail](https://agenda.infn.it/event/23347/contributions/122055/). 
 - September 30th, 2020, 4:10pm UTC: [Quantum Conversations](https://quantum.sv/). Open to all. Attendees needed to fill out a RSVP. [Video](https://www.youtube.com/watch?v=Il9Xk8OyL-Q&t=825).
 - October 14th, 2020, 8:00pm UTC: [IEEE Quantum Week](https://qce.quantum.ieee.org/paper-tracks/) Requires registration.
+- November 26th, 2020, 1:00pm UTC: University of Milan [qsem seminar](https://sites.unimi.it/aqm/seminar-by-nathan-shammah/), @nathanshammah.
 - December 3rd, 2020: 7:00am UTC: Talk to Entropica Labs. @andreamari and @nathanshammah
 - December 8th, 2020: 3:00pm UTC: Talk to Chalmers University of Technology (Host: Anton Frisk Kockum). @rmlarose and @nathanshammah
 - March 15th-19th, 2021: Two talks at the APS March Meeting, Session C33 and [E33](https://meetings.aps.org/Meeting/MAR21/Session/E33).  @ryanlarose ("Methods and benchmarks for error mitigation techniques on noisy quantum computers", March 15th) and @andreamari ("Quantum error mitigation in the presence of time-correlated noise", March 16th)
