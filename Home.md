@@ -6,10 +6,11 @@ Welcome to the mitiq wiki!
 - **Current**: 
     - Zero-Noise Extrapolation (ZNE)
     - Probabilistic Error Cancellation (PEC)
-- **Planned**: 
     - Clifford Data Regression
+- **Planned**: 
+
 - **Candidates for the future (not planned)**:
-    - Symmetry-based techniques, such as: Error Suppression by Derangement / Virtual Distillation
+    - Symmetry-based techniques, such as: Error Suppression by Derangement / Virtual Distillation, Symmetry Verification.
     - Dynamical Decoupling
 
 ### Integrations / APIs
@@ -17,6 +18,7 @@ Welcome to the mitiq wiki!
     - Cirq
     - Qiskit
     - PyQuil
+    - Braket
 - **Future**:
     - PennyLane
     - QuTiP
