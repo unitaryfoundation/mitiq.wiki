@@ -1,5 +1,6 @@
 A list of talks and events where Mitiq is being illustrated to the research community and where the developers can receive feedback: 
 
+- January 26th, 2021: [Mitiq - Quantum error mitigation in practice](https://twitter.com/QRSToronto/status/1356584774819840002?s=20), Quantum Research Seminars Toronto.
 - June 24th, 2020: [Mitiq Alpha Preview Interactive Workshop](https://github.com/unitaryfund/mitiq/wiki/Mitiq-alpha-preview:-remote-workshop).
 - August 27th, 2020: SchWARMA <> Mitiq @ APL, Johns Hopkins.
 - September 1st, 2020: QuTiP qip devs.
