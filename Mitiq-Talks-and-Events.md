@@ -12,11 +12,11 @@ A list of talks and events where Mitiq is being illustrated to the research comm
 - November 26th, 2020, 1:00pm UTC: University of Milan [qsem seminar](https://sites.unimi.it/aqm/seminar-by-nathan-shammah/), @nathanshammah.
 - December 3rd, 2020: 7:00am UTC: Talk to Entropica Labs. @andreamari and @nathanshammah
 - December 8th, 2020: 3:00pm UTC: Talk to Chalmers University of Technology (Host: Anton Frisk Kockum). @rmlarose and @nathanshammah
+- January 26th, 2021: [Mitiq - Quantum error mitigation in practice](https://twitter.com/QRSToronto/status/1356584774819840002?s=20), Quantum Research Seminars Toronto.
 - March 15th-19th, 2021: Two talks at the APS March Meeting, Session C33 and [E33](https://meetings.aps.org/Meeting/MAR21/Session/E33).  @ryanlarose ("Methods and benchmarks for error mitigation techniques on noisy quantum computers", March 15th) and @andreamari ("Quantum error mitigation in the presence of time-correlated noise", March 16th)
 - June 22nd, 2021: Talk at the Second International workshop on Programming Languages for Quantum Computing ([PlanQC](https://pldi21.sigplan.org/home/planqc-2021)). @andreamari 
 - June 29th, 2021: Talk at the Galileo Galileo Summer School - ([Quantum Computing and Sensing](https://www.ggi.infn.it/showevent.pl?id=402)). @nathanshammah
 - December 3rd, 2021: Qiskit Seminar Series - ([Digital Error Mitigation with Mitiq](https://youtu.be/QK3Vkn2MCCg)). @andreamari
-- January 26th, 2021: [Mitiq - Quantum error mitigation in practice](https://twitter.com/QRSToronto/status/1356584774819840002?s=20), Quantum Research Seminars Toronto.
 
 Join the Mitiq community for discussions and questions on Unitary Fund's Discord server, in the #mitiq channel, at [discord.unitary.fund](https://discord.unitary.fund).
 
