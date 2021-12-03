@@ -1,6 +1,5 @@
 A list of talks and events where Mitiq is being illustrated to the research community and where the developers can receive feedback: 
 
-- January 26th, 2021: [Mitiq - Quantum error mitigation in practice](https://twitter.com/QRSToronto/status/1356584774819840002?s=20), Quantum Research Seminars Toronto.
 - June 24th, 2020: [Mitiq Alpha Preview Interactive Workshop](https://github.com/unitaryfund/mitiq/wiki/Mitiq-alpha-preview:-remote-workshop).
 - August 27th, 2020: SchWARMA <> Mitiq @ APL, Johns Hopkins.
 - September 1st, 2020: QuTiP qip devs.
@@ -17,8 +16,7 @@ A list of talks and events where Mitiq is being illustrated to the research comm
 - June 22nd, 2021: Talk at the Second International workshop on Programming Languages for Quantum Computing ([PlanQC](https://pldi21.sigplan.org/home/planqc-2021)). @andreamari 
 - June 29th, 2021: Talk at the Galileo Galileo Summer School - ([Quantum Computing and Sensing](https://www.ggi.infn.it/showevent.pl?id=402)). @nathanshammah
 - December 3rd, 2021: Qiskit Seminar Series - ([Digital Error Mitigation with Mitiq](https://youtu.be/QK3Vkn2MCCg)). @andreamari
-
-
+- January 26th, 2021: [Mitiq - Quantum error mitigation in practice](https://twitter.com/QRSToronto/status/1356584774819840002?s=20), Quantum Research Seminars Toronto.
 
 Join the Mitiq community for discussions and questions on Unitary Fund's Discord server, in the #mitiq channel, at [discord.unitary.fund](https://discord.unitary.fund).
 
