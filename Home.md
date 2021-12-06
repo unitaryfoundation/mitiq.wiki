@@ -7,11 +7,14 @@ Welcome to the mitiq wiki!
     - Zero-Noise Extrapolation (ZNE)
     - Probabilistic Error Cancellation (PEC)
     - Clifford Data Regression
+    - Readout error mitigation
+
 - **Planned**: 
+    - Dynamical Decoupling
+    - Noise-Extended Probabilistic Error Cancellation (NEPEC)
 
 - **Candidates for the future (not planned)**:
     - Symmetry-based techniques, such as: Error Suppression by Derangement / Virtual Distillation, Symmetry Verification.
-    - Dynamical Decoupling
 
 ### Integrations / APIs
 - **Current**: 
@@ -19,8 +22,9 @@ Welcome to the mitiq wiki!
     - Qiskit
     - PyQuil
     - Braket
-- **Future**:
     - PennyLane
+
+- **Future**:
     - QuTiP
     - OpenPulse.
 
