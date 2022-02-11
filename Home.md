@@ -43,7 +43,7 @@ Continue Benchmark project: Finalize results and data analysis
 - **Mitiq Maintenance and enhancements**: Identify and fix at least 6 open issues with a high-priority label (p0 or p1).
 - **Prototype QIR support**: and propose full implementation timeline
 
-### Q2 
+### Q3
 - **Test DD on hardware**: Use Mitiq’s DD on a hardware provider with a benchmark circuit to demonstrate improved performance (more accurate results) in the docs.
 - **Benchmarks**: Write and upload paper with results
 - **Prototype readout error mitigation (REM)**
