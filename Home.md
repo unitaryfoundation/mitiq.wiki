@@ -1,6 +1,6 @@
 Welcome to the mitiq wiki!
 
-## Mitiq Roadmap (summary)
+## Mitiq Roadmap (summary, look [here](#Mitiq-2022-Roadmap) for 2022 planning)
 
 ### Error mitigation techniques:
 - **Current**: 
@@ -29,9 +29,8 @@ Welcome to the mitiq wiki!
     - OpenPulse.
 
 ## Mitiq 2022 Roadmap
-Mitiq Roadmap 2022
-Mission: Make error mitigation easily available to everyone running programs on quantum computers.
-Objective: Mitiq should be so effective that every quantum program should compile through mitiq.
+**Mission**: Make error mitigation easily available to everyone running programs on quantum computers.
+**Objective**: Mitiq should be so effective that every quantum program should compile through mitiq.
 
 ### Q1 
 - **Scope and prototype Dynamical Decoupling (DD)**: Literature Review. Notebooks. Write a function which inserts spin echoes on idle qubits in a Cirq circuit that shows some possible improvement in estimated expectation values.
