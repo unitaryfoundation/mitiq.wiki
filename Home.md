@@ -39,7 +39,7 @@ Welcome to the mitiq wiki!
 
 ### Q2 
 - **Implement DD and make public release**: Incorporate tools into a Mitiq module/technique: (i) Use conversions for frontend IO, (ii) define an `execute_with_dd` function with the canonical Mitiq signature.
-Continue Benchmark project: Finalize results and data analysis 
+- **Continue Benchmark project**: Finalize results and data analysis 
 - **Mitiq Maintenance and enhancements**: Identify and fix at least 6 open issues with a high-priority label (p0 or p1).
 - **Prototype QIR support**: and propose full implementation timeline
 
