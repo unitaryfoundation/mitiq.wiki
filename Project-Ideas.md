@@ -43,9 +43,10 @@ Git, Python, basic knowledge of quantum computing.
 
 #### Mentors
 - Andrea Mari (andrea@unitary.fund)
+- Misty Wahl
+- Aaron Robertson
+- Sarah Kaiser (sarah@unitary.fund)
 - Nathan Shammah (nathan@unitary.fund)
-- Unitary Fund Technical Staff (opt-in)
-- Unitary Fund Ambassadors (opt-in)
 
 #### Difficulty
 Medium
@@ -76,9 +77,11 @@ A successful project would increase the supported quantum gates in Mitiq from Qi
 Git, Python, basic knowledge of quantum computing, Qiskit. 
 
 #### Mentors
-Nathan Shammah (nathan@unitary.fund)
-Unitary Fund Technical Staff (opt-in)
-Unitary Fund Ambassadors (opt-in)
+- Sarah Kaiser (sarah@unitary.fund)
+- Nathan Shammah (nathan@unitary.fund)
+- Andrea Mari (andrea@unitary.fund)
+- Misty Wahl
+- Aaron Robertson
 
 #### Difficulty
 Easy/Medium. (would work well with a shorter project in GSoC)
