@@ -85,3 +85,41 @@ Git, Python, basic knowledge of quantum computing, Qiskit.
 
 #### Difficulty
 Easy/Medium. (would work well with a shorter project in GSoC)
+
+### 3. Implement Randomized Compiling
+#### Description
+Randomized compiling (RC) is another mitigation technique in scope for Mitiq [1][2][3]. RC creates a set of “randomized” circuits that are logically equivalent to the original “bare” circuit, without increasing circuit depth. Its aim is to convert coherent errors into incoherent errors, to reduce worst case error rates and, in the ideal implementation, “completely suppress off-diagonal terms … resulting from coherent errors”[2].
+
+RC is in the Mitiq roadmap and it is planned for late 2022. If this GSoC project is successful, the implementation of RC in Mitiq can be anticipated with further detail and scoping.
+
+The general scope of this project is to finalize the implementation of RC in Mitiq. RC should become a new error mitigation technique that Mitiq’s users can apply in a similar way as other supported techniques (ZNE, PEC, CDR).
+
+#### Read the relevant issues and discussions -
+- [#513](https://github.com/unitaryfund/mitiq/issues/513)
+- [#864](https://github.com/unitaryfund/mitiq/issues/864)
+
+#### Expected outcomes
+Implement the simple CNOT case demonstrated in [1] as MVP? Beyond that, abstract out gate insertion as “twirling”. Identify interleaved single-qubit “easy” gates and two-qubit “hard” gates. In the interleaved case, twirling gates are chosen at random from a set, inserted between easy/hard gates, then in subsequent cycles chosen to undo the previous cycle.
+
+- `execute_with_rc()`
+- `mitigate_executor()`
+- `rc_decorator()`
+#### Skills
+Git, Python, basic knowledge of quantum computing.
+
+#### Mentors
+- Andrea Mari (andrea@unitary.fund)
+- Misty Wahl
+- Aaron Robertson
+- Sarah Kaiser (sarah@unitary.fund)
+- Nathan Shammah (nathan@unitary.fund)
+
+#### Difficulty
+Medium
+
+#### References
+[1] Miroslav Urbanek, Benjamin Nachman, Vincent R. Pascuzzi, Andre He, Christian W. Bauer, and Wibe A. de Jong, Mitigating depolarizing noise on quantum computers with noise-estimation circuits, Phys. Rev. Lett. 127, 270502 (2021) https://arxiv.org/abs/2103.08591
+
+[2] Hashim, Akel and Naik, Ravi K. and Morvan, Alexis and Ville, Jean-Loup and Mitchell, Bradley and Kreikebaum, John Mark and Davis, Marc and Smith, Ethan and Iancu, Costin and O'Brien, Kevin P. and Hincks, Ian and Wallman, Joel J. and Emerson, Joseph and Siddiqi, Irfan, Randomized Compiling for Scalable Quantum Computing on a Noisy Superconducting Quantum Processor, Phys. Rev. X 11, 041039 (2021). https://journals.aps.org/prx/abstract/10.1103/PhysRevX.11.041039
+
+[3] Wallman, Joel J. and Emerson, Joseph, Noise tailoring for scalable quantum computation via randomized compiling, Phys. Rev. A 94, 052325 (2016). https://arxiv.org/abs/1512.01098
