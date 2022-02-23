@@ -123,3 +123,26 @@ Medium
 [2] Hashim, Akel and Naik, Ravi K. and Morvan, Alexis and Ville, Jean-Loup and Mitchell, Bradley and Kreikebaum, John Mark and Davis, Marc and Smith, Ethan and Iancu, Costin and O'Brien, Kevin P. and Hincks, Ian and Wallman, Joel J. and Emerson, Joseph and Siddiqi, Irfan, Randomized Compiling for Scalable Quantum Computing on a Noisy Superconducting Quantum Processor, Phys. Rev. X 11, 041039 (2021). https://journals.aps.org/prx/abstract/10.1103/PhysRevX.11.041039
 
 [3] Wallman, Joel J. and Emerson, Joseph, Noise tailoring for scalable quantum computation via randomized compiling, Phys. Rev. A 94, 052325 (2016). https://arxiv.org/abs/1512.01098
+
+### 4. Develop hybrid algorithm support for Mitiq
+#### Description
+Mitiq is a package that at a high level takes circuits and returns error mitigated results (basically a float or an array of floats). As the industry moves to fully quantum and classical representations of programs, it will be important to support error mitigation with these new representations. The project would be developing a prototype and contributing to open source tools that would allow the existing Mitiq package (or fork of) to consume and produce hybrid quantum programs in the QIR representation.
+
+#### Read the relevant issues and discussions -
+- [#1139](https://github.com/unitaryfund/mitiq/issues/1139)
+
+#### Expected outcomes
+A successful project would demonstrate an MVP where a hybrid quantum program could be passed to Mitiq, and it would return a new program with built-in error mitigation.
+
+#### Skills
+Git, Python, basic knowledge of quantum computing, bonus C++/LLVM/compiler experience. 
+
+#### Mentors
+- Sarah Kaiser (sarah@unitary.fund)
+- Nathan Shammah (nathan@unitary.fund)
+- Andrea Mari (andrea@unitary.fund)
+- Misty Wahl
+- Aaron Robertson
+
+#### Difficulty
+Medium
