@@ -10,8 +10,8 @@ You need to apply directly on the GSoC website in order to be considered as a GS
 Students are expected to demonstrate interaction with the Mitiq project and community in their GSoC project proposal (submitted through the GSoC website). 
 
 There are several ways to get involved in the project:
-- You can join the Mitiq dev meeting that is every Friday at 6:00 pm CET or one of the Wednesday’s meetings at 6:30 pm CET (which can be Mitiq office hours, a guest talk, or a journal club event). 
-- You can get familiar with quantum error mitigation in the Mitiq documentation, here.
+- You can join the Mitiq dev meeting that is every Friday at 6:00 pm CET or one of the Wednesday’s meetings at 6:30 pm CET (which can be Mitiq office hours, a guest talk, or a journal club event) on [http://discord.unitary.fund/](http://discord.unitary.fund/). 
+- You can get familiar with quantum error mitigation in the Mitiq documentation, [here](https://mitiq.readthedocs.io/en/latest/guide/error-mitigation.html).
 - We encourage you to get in touch with the Mitiq team on the Unitary Fund Discord server (there is #mitiq channel).
 - You can email the UF technical staff about your interest in a specific project idea and share a draft proposal of yours ahead of time for feedback or a chat (emails below under each project). 
 - Please consider **solving** one of the [**open issues**](https://github.com/unitaryfund/mitiq/issues) on Mitiq with a pull request. Guidelines to contributing can be found in the [Mitiq documentation](https://mitiq.readthedocs.io/en/latest/toc_contributing.html); a summary is present in template PR. Some issues are labeled as [“good first issue”](https://github.com/unitaryfund/mitiq/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22). 
