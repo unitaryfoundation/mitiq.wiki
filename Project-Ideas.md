@@ -51,6 +51,9 @@ Git, Python, basic knowledge of quantum computing.
 #### Difficulty
 Medium
 
+#### Expected size of project 
+350 hours.
+
 #### References
 [1] S. Bravyi, S. Sheldon, A. Kandala, D. C. McKay, and J. M. Gambetta,
 Mitigating measurement errors in multi-qubit experiments, Phys. Rev. A 103, 042605 (2021).
@@ -84,7 +87,10 @@ Git, Python, basic knowledge of quantum computing, Qiskit.
 - Aaron Robertson
 
 #### Difficulty
-Easy/Medium. (would work well with a shorter project in GSoC)
+Easy
+
+#### Expected size of project 
+175 hours
 
 ### 3. Implement Randomized Compiling
 #### Description
@@ -104,6 +110,7 @@ Implement the simple CNOT case demonstrated in [1] as MVP? Beyond that, abstract
 - `execute_with_rc()`
 - `mitigate_executor()`
 - `rc_decorator()`
+
 #### Skills
 Git, Python, basic knowledge of quantum computing.
 
@@ -116,6 +123,9 @@ Git, Python, basic knowledge of quantum computing.
 
 #### Difficulty
 Medium
+
+#### Expected size of project 
+350 hours
 
 #### References
 [1] Miroslav Urbanek, Benjamin Nachman, Vincent R. Pascuzzi, Andre He, Christian W. Bauer, and Wibe A. de Jong, Mitigating depolarizing noise on quantum computers with noise-estimation circuits, Phys. Rev. Lett. 127, 270502 (2021) https://arxiv.org/abs/2103.08591
@@ -146,3 +156,6 @@ Git, Python, basic knowledge of quantum computing, bonus C++/LLVM/compiler exper
 
 #### Difficulty
 Medium
+
+#### Expected size of project 
+350 hours
