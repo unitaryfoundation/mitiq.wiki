@@ -11,7 +11,7 @@ Welcome to the mitiq wiki!
 
 - **Planned**: 
     - Dynamical Decoupling
-    - Noise-Extended Probabilistic Error Cancellation (NEPEC)
+    - Noise-Extended Probabilistic Error Cancellation ([NEPEC](https://arxiv.org/abs/2108.02237))
 
 - **Candidates for the future (not planned)**:
     - Symmetry-based techniques, such as: Error Suppression by Derangement / Virtual Distillation, Symmetry Verification.
