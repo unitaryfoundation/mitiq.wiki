@@ -15,6 +15,7 @@ Welcome to the mitiq wiki!
 
 - **Candidates for the future (not planned)**:
     - Symmetry-based techniques, such as: Error Suppression by Derangement / Virtual Distillation, Symmetry Verification.
+    - Pauli twirling / randomized compiling
 
 ### Integrations / APIs
 - **Current**: 
