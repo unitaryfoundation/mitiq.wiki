@@ -1,13 +1,4 @@
 # Project Ideas for Mitiq
-Program Details: [summerofcode.withgoogle.com/](summerofcode.withgoogle.com/)
-See for reference also the QuTiP GSoC project ideas: [github.com/qutip/qutip/wiki/Google-Summer-of-Code-2021](github.com/qutip/qutip/wiki/Google-Summer-of-Code-2021)
-
-## Google Summer of Code
-Unitary Fund is applying to Google Summer of Code (GSoC) 2022. Read more about the timeline. 
-You need to apply directly on the GSoC website in order to be considered as a GSoC candidate.
-
-### Pre-Requirements
-Students are expected to demonstrate interaction with the Mitiq project and community in their GSoC project proposal (submitted through the GSoC website). 
 
 There are several ways to get involved in the project:
 - You can join the Mitiq dev meeting that is every Friday at 6:00 pm CET or one of the Wednesday’s meetings at 6:30 pm CET (which can be Mitiq office hours, a guest talk, or a journal club event) on [http://discord.unitary.fund/](http://discord.unitary.fund/). 
