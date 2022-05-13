@@ -1,23 +1,37 @@
 A list of talks and events where Mitiq is being illustrated to the research community and where the developers can receive feedback: 
 
-- June 24th, 2020: [Mitiq Alpha Preview Interactive Workshop](https://github.com/unitaryfund/mitiq/wiki/Mitiq-alpha-preview:-remote-workshop).
-- August 27th, 2020: SchWARMA <> Mitiq @ APL, Johns Hopkins.
-- September 1st, 2020: QuTiP qip devs.
-- September 9nd, 2020: XaCC <> Mitiq @ ORNL.
-- September 11th, 2020: IBM research.
-- September 23, 2020, 5:20pm UTC: [IWQC](https://quantumweek2020.cambridgequantum.com/iwqc20.html), 4th International Workshop on Quantum Compilation. [Video](https://www.youtube.com/watch?v=mLJNDFtAmDk).
-- September 30th, 2020, 2:00pm UTC: [YIQIS](https://agenda.infn.it/event/23347/), Young Italian Quantum Information Science Conference. [Program](https://agenda.infn.it/event/23347/timetable/#20200930.detailed). [Event detail](https://agenda.infn.it/event/23347/contributions/122055/). 
-- September 30th, 2020, 4:10pm UTC: [Quantum Conversations](https://quantum.sv/). Open to all. Attendees needed to fill out a RSVP. [Video](https://www.youtube.com/watch?v=Il9Xk8OyL-Q&t=825).
-- October 14th, 2020, 8:00pm UTC: [IEEE Quantum Week](https://qce.quantum.ieee.org/paper-tracks/) Requires registration.
-- November 26th, 2020, 1:00pm UTC: University of Milan [qsem seminar](https://sites.unimi.it/aqm/seminar-by-nathan-shammah/), @nathanshammah.
-- December 3rd, 2020: 7:00am UTC: Talk to Entropica Labs. @andreamari and @nathanshammah
-- December 8th, 2020: 3:00pm UTC: Talk to Chalmers University of Technology (Host: Anton Frisk Kockum). @rmlarose and @nathanshammah
-- January 26th, 2021: [Mitiq - Quantum error mitigation in practice](https://twitter.com/QRSToronto/status/1356584774819840002?s=20), Quantum Research Seminars Toronto.
-- March 15th-19th, 2021: Two talks at the APS March Meeting, Session C33 and [E33](https://meetings.aps.org/Meeting/MAR21/Session/E33).  @ryanlarose ("Methods and benchmarks for error mitigation techniques on noisy quantum computers", March 15th) and @andreamari ("Quantum error mitigation in the presence of time-correlated noise", March 16th)
-- June 22nd, 2021: Talk at the Second International workshop on Programming Languages for Quantum Computing, [PlanQC 2021](https://pldi21.sigplan.org/home/planqc-2021). @andreamari 
-- June 29th, 2021: Talk at the Galileo Galileo Summer School - ([Quantum Computing and Sensing](https://www.ggi.infn.it/showevent.pl?id=402)). @nathanshammah
-- December 3rd, 2021: Qiskit Seminar Series - [Digital Error Mitigation with Mitiq](https://youtu.be/QK3Vkn2MCCg). @andreamari
+## Upcoming Talks
+- June 1st-3rd, 2022 at The [QSC/SQMS Quantum Algorithms Workshop](https://cquic.unm.edu/events/2022/05/qaw.html), University of New Mexico (and online on Zoom as a free workshop), "*Quantum Error Mitigation on NISQ computers and simulators*", @nathanshammah
+- May 18th-20th, 2022 at The [2022 Quantum Science Days](https://qworld.net/qscience-days-2022/) by QWorld, Online free event, "* Quantum Error Mitigation with the Mitiq open-source project
+*", @nathanshammah
+
+## Past Talks
+
+### 2022
 - February 17th, 2022: Mitiq: a Python library for quantum error mitigation, [QHack 2022](https://qhack.ai/schedule). @andreamari
+id=402)). 
+
+### 2021
+- December 3rd, 2021: Qiskit Seminar Series - [Digital Error Mitigation with Mitiq](https://youtu.be/QK3Vkn2MCCg). @andreamari
+- June 29th, 2021: Talk at the Galileo Galileo Summer School - ([Quantum Computing and Sensing](https://www.ggi.infn.it/showevent.pl?
+- June 22nd, 2021: Talk at the Second International workshop on Programming Languages for Quantum Computing, [PlanQC 2021](https://pldi21.sigplan.org/home/planqc-2021). @andreamari 
+- March 15th-19th, 2021: Two talks at the APS March Meeting, Session C33 and [E33](https://meetings.aps.org/Meeting/MAR21/Session/E33).  @ryanlarose ("Methods and benchmarks for error mitigation techniques on noisy quantum computers", March 15th) and @andreamari ("Quantum error mitigation in the presence of time-correlated noise", March 16th)
+- January 26th, 2021: [Mitiq - Quantum error mitigation in practice](https://twitter.com/QRSToronto/status/1356584774819840002?s=20), Quantum Research Seminars Toronto.
+
+### 2020
+- December 8th, 2020: 3:00pm UTC: Talk to Chalmers University of Technology (Host: Anton Frisk Kockum). @rmlarose and @nathanshammah
+- December 3rd, 2020: 7:00am UTC: Talk to Entropica Labs. @andreamari and @nathanshammah
+- November 26th, 2020, 1:00pm UTC: University of Milan [qsem seminar](https://sites.unimi.it/aqm/seminar-by-nathan-shammah/), @nathanshammah.
+- October 14th, 2020, 8:00pm UTC: [IEEE Quantum Week](https://qce.quantum.ieee.org/paper-tracks/) Requires registration.
+- September 30th, 2020, 4:10pm UTC: [Quantum Conversations](https://quantum.sv/). Open to all. Attendees needed to fill out a RSVP. [Video](https://www.youtube.com/watch?v=Il9Xk8OyL-Q&t=825).
+- September 30th, 2020, 2:00pm UTC: [YIQIS](https://agenda.infn.it/event/23347/), Young Italian Quantum Information Science Conference. [Program](https://agenda.infn.it/event/23347/timetable/#20200930.detailed). [Event detail](https://agenda.infn.it/event/23347/contributions/122055/). 
+- September 23, 2020, 5:20pm UTC: [IWQC](https://quantumweek2020.cambridgequantum.com/iwqc20.html), 4th International Workshop on Quantum Compilation. [Video](https://www.youtube.com/watch?v=mLJNDFtAmDk).
+- September 11th, 2020: IBM research.
+- September 9th, 2020: XaCC <> Mitiq @ ORNL.
+- September 1st, 2020: QuTiP qip devs.
+- August 27th, 2020: SchWARMA <> Mitiq @ APL, Johns Hopkins.
+- June 24th, 2020: [Mitiq Alpha Preview Interactive Workshop](https://github.com/unitaryfund/mitiq/wiki/Mitiq-alpha-preview:-remote-workshop).
+
 
 Join the Mitiq community for discussions and questions on Unitary Fund's Discord server, in the #mitiq channel, at [discord.unitary.fund](https://discord.unitary.fund).
 
