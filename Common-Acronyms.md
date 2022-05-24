@@ -1,0 +1,10 @@
+Here is a collection of acronyms one may come across while working with/contributing to mitiq.
+
+| Acronym | Meaning |
+| --- | --- |
+| RFC | Request For Comments |
+| MEP | Mitiq Enhancement Proposal |
+| ZNE | Zero Noise Extrapolation |
+| PEC | Probabilistic Error Cancellation |
+| CDR | Clifford Data Regression |
+| DDD | Dynamical Digital Decoupling |
