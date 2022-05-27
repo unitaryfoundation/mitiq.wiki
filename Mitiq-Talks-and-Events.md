@@ -13,7 +13,7 @@ id=402)).
 
 ### 2021
 - December 3rd, 2021: Qiskit Seminar Series - [Digital Error Mitigation with Mitiq](https://youtu.be/QK3Vkn2MCCg). @andreamari
-- June 29th, 2021: Talk at the Galileo Galileo Summer School - ([Quantum Computing and Sensing](https://www.ggi.infn.it/showevent.pl?
+- June 29th, 2021: Talk at the Galileo Galileo Summer School - [Quantum Computing and Sensing](https://www.ggi.infn.it/showevent.pl?id=402)
 - June 22nd, 2021: Talk at the Second International workshop on Programming Languages for Quantum Computing, [PlanQC 2021](https://pldi21.sigplan.org/home/planqc-2021). @andreamari 
 - March 15th-19th, 2021: Two talks at the APS March Meeting, Session C33 and [E33](https://meetings.aps.org/Meeting/MAR21/Session/E33).  @ryanlarose ("Methods and benchmarks for error mitigation techniques on noisy quantum computers", March 15th) and @andreamari ("Quantum error mitigation in the presence of time-correlated noise", March 16th)
 - January 26th, 2021: [Mitiq - Quantum error mitigation in practice](https://twitter.com/QRSToronto/status/1356584774819840002?s=20), Quantum Research Seminars Toronto.
