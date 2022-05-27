@@ -8,3 +8,4 @@ Here is a collection of acronyms one may come across while working with/contribu
 | PEC | Probabilistic Error Cancellation |
 | CDR | Clifford Data Regression |
 | DDD | Dynamical Digital Decoupling |
+| QIR | Quantum Intermediate Representation |
