@@ -1,13 +1,17 @@
 A list of talks and events where Mitiq is being illustrated to the research community and where the developers can receive feedback: 
 
 ## Upcoming Talks
-- May 18th-20th, 2022 at The [QSC/SQMS Quantum Algorithms Workshop](https://cquic.unm.edu/events/2022/05/qaw.html), University of New Mexico (and online on Zoom as a free workshop), "*Quantum Error Mitigation on NISQ computers and simulators*", @nathanshammah
-- June 1st-3rd, 2022 at The [2022 Quantum Science Days](https://qworld.net/qscience-days-2022/) by QWorld, Online free event, "* Quantum Error Mitigation with the Mitiq open-source project
-*", @nathanshammah
+
+- June 7th, 2022 at The TEAM program review, @nathanshammah @andreamari @mistywahl
+- July 28th, 2022 at The GGI Summer School on quantum computing, [link](https://www.ggi.infn.it/showevent.pl?id=436) @nathanshammah @andreamari
+
 
 ## Past Talks
 
 ### 2022
+- June 1st-3rd, 2022 at The [2022 Quantum Science Days](https://qworld.net/qscience-days-2022/) by QWorld, Online free event, "* Quantum Error Mitigation with the Mitiq open-source project
+*", @nathanshammah
+- May 18th-20th, 2022 at The [QSC/SQMS Quantum Algorithms Workshop](https://cquic.unm.edu/events/2022/05/qaw.html), University of New Mexico (and online on Zoom as a free workshop), "*Quantum Error Mitigation on NISQ computers and simulators*", @nathanshammah
 - February 17th, 2022: Mitiq: a Python library for quantum error mitigation, [QHack 2022](https://qhack.ai/schedule). @andreamari
 id=402)). 
 
