@@ -10,3 +10,4 @@ Here is a collection of acronyms one may come across while working with/contribu
 | DDD | Dynamical Digital Decoupling |
 | QIR | Quantum Intermediate Representation |
 | TOC | Table Of Contents |
+| QVM | Quantum Virtual Machine |
