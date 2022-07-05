@@ -11,3 +11,4 @@ Here is a collection of acronyms one may come across while working with/contribu
 | QIR | Quantum Intermediate Representation |
 | TOC | Table Of Contents |
 | QVM | Quantum Virtual Machine |
+| RTD | Read The Docs |
