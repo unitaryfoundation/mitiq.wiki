@@ -11,11 +11,13 @@ Welcome to the mitiq wiki!
 
 - **Planned**: 
     - Readout error mitigation
-    - Noise-Extended Probabilistic Error Cancellation ([NEPEC](https://arxiv.org/abs/2108.02237))
+    - Learning-based PEC
 
 - **Candidates for the future (not planned)**:
+    - Noise-Extended Probabilistic Error Cancellation ([NEPEC](https://arxiv.org/abs/2108.02237))
     - Symmetry-based techniques, such as: Error Suppression by Derangement / Virtual Distillation, Symmetry Verification.
     - Pauli twirling / randomized compiling
+    - Entanglement forging / circuit knitting
 
 ### Integrations / APIs
 - **Current**: 
@@ -25,9 +27,9 @@ Welcome to the mitiq wiki!
     - Braket
     - PennyLane
 
-- **Future**:
+- **Candidate**:
     - QuTiP
-    - OpenPulse.
+    - OpenPulse
 
 ## Mitiq 2022 Roadmap
 **Mission**: Make error mitigation easily available to everyone running programs on quantum computers.
