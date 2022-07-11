@@ -7,10 +7,10 @@ Welcome to the mitiq wiki!
     - Zero-Noise Extrapolation (ZNE)
     - Probabilistic Error Cancellation (PEC)
     - Clifford Data Regression
-    - Readout error mitigation
+    - Digital Dynamical Decoupling
 
 - **Planned**: 
-    - Dynamical Decoupling
+    - Readout error mitigation
     - Noise-Extended Probabilistic Error Cancellation ([NEPEC](https://arxiv.org/abs/2108.02237))
 
 - **Candidates for the future (not planned)**:
