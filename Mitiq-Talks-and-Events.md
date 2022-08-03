@@ -9,14 +9,13 @@ A list of talks and events where Mitiq is being illustrated to the research comm
 
 ### 2022
 
-- July 28th, 2022 at The [GGI Summer School - SQMS](https://www.ggi.infn.it/showevent.pl?id=436), hands-on lab on Mitiq. [Jupyter notebooks](https://www.ggi.infn.it/talkfiles/bonuses/bonus6073.zip). [Video](https://www.youtube.com/watch?v=rrDWm1dDdNk&list=PL1CFLtxeIrQoQFWjMgSAE_dkrCNT8pA6f&index=13). @andreamari
-- July 28th, 2022 at The [GGI Summer School - SQMS](https://www.ggi.infn.it/showevent.pl?id=436), lecture on Quantum Error Mitigation. [Slides](https://www.ggi.infn.it/talkfiles/slides/slides6070.pdf). [Video](https://www.youtube.com/watch?v=57T29hewkok&list=PL1CFLtxeIrQoQFWjMgSAE_dkrCNT8pA6f&index=1). @nathanshammah
-- June 7th, 2022 at The TEAM program review, @nathanshammah @andreamari @mistywahl
-- June 1st-3rd, 2022 at The [2022 Quantum Science Days](https://qworld.net/qscience-days-2022/) by QWorld, Online free event, "* Quantum Error Mitigation with the Mitiq open-source project
-*", @nathanshammah
-- May 18th-20th, 2022 at The [QSC/SQMS Quantum Algorithms Workshop](https://cquic.unm.edu/events/2022/05/qaw.html), University of New Mexico (and online on Zoom as a free workshop), "*Quantum Error Mitigation on NISQ computers and simulators*", @nathanshammah
-- February 17th, 2022: Mitiq: a Python library for quantum error mitigation, [QHack 2022](https://qhack.ai/schedule). @andreamari
-id=402)). 
+- July 28th, 2022 - [GGI Summer School - SQMS](https://www.ggi.infn.it/showevent.pl?id=436), hands-on lab on Mitiq. [Jupyter notebooks](https://www.ggi.infn.it/talkfiles/bonuses/bonus6073.zip). [Video](https://www.youtube.com/watch?v=rrDWm1dDdNk&list=PL1CFLtxeIrQoQFWjMgSAE_dkrCNT8pA6f&index=13). @andreamari
+- July 28th, 2022 - [GGI Summer School - SQMS](https://www.ggi.infn.it/showevent.pl?id=436), lecture on Quantum Error Mitigation. [Slides](https://www.ggi.infn.it/talkfiles/slides/slides6070.pdf). [Video](https://www.youtube.com/watch?v=57T29hewkok&list=PL1CFLtxeIrQoQFWjMgSAE_dkrCNT8pA6f&index=1). @nathanshammah
+- June 7th, 2022 - TEAM program review. @nathanshammah @andreamari @mistywahl
+- June 1st-3rd, 2022 - [2022 Quantum Science Days](https://qworld.net/qscience-days-2022/) by QWorld, Online free event, "* Quantum Error Mitigation with the Mitiq open-source project
+*". @nathanshammah
+- May 18th-20th, 2022 - [QSC/SQMS Quantum Algorithms Workshop](https://cquic.unm.edu/events/2022/05/qaw.html), University of New Mexico (and online on Zoom as a free workshop), "Quantum Error Mitigation on NISQ computers and simulators". @nathanshammah
+- February 17th, 2022 - [QHack 2022](https://qhack.ai/schedule), Mitiq: a Python library for quantum error mitigation. @andreamari
 
 ### 2021
 - December 3rd, 2021: Qiskit Seminar Series - [Digital Error Mitigation with Mitiq](https://youtu.be/QK3Vkn2MCCg). @andreamari
