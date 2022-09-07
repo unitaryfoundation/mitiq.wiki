@@ -11,6 +11,7 @@ A list of talks and events where Mitiq is being illustrated to the research comm
 
 - July 28th, 2022 - [GGI Summer School - SQMS](https://www.ggi.infn.it/showevent.pl?id=436), hands-on lab on Mitiq. [Jupyter notebooks](https://www.ggi.infn.it/talkfiles/bonuses/bonus6073.zip). [Video](https://www.youtube.com/watch?v=rrDWm1dDdNk&list=PL1CFLtxeIrQoQFWjMgSAE_dkrCNT8pA6f&index=13). @andreamari
 - July 28th, 2022 - [GGI Summer School - SQMS](https://www.ggi.infn.it/showevent.pl?id=436), lecture on Quantum Error Mitigation. [Slides](https://www.ggi.infn.it/talkfiles/slides/slides6070.pdf). [Video](https://www.youtube.com/watch?v=57T29hewkok&list=PL1CFLtxeIrQoQFWjMgSAE_dkrCNT8pA6f&index=1). @nathanshammah
+- June 7th, 2022 - [PostQuantumCifris](https://www.decifris.it/PQCifris),  *"Quantum computers in theory and in practice"*. [Video](https://youtu.be/61bX0j8ov5s). @andreamari
 - June 7th, 2022 - TEAM program review. @nathanshammah @andreamari @mistywahl
 - June 1st-3rd, 2022 - [2022 Quantum Science Days](https://qworld.net/qscience-days-2022/) by QWorld, Online free event, "* Quantum Error Mitigation with the Mitiq open-source project
 *". @nathanshammah
