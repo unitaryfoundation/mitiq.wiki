@@ -2,7 +2,7 @@ A list of talks and events where Mitiq is being illustrated to the research comm
 
 ## Upcoming Talks
 
-- September 15th, 2022 - [Quantum Africa 6 Conference](https://qa.eaifr.org/), *"Quantum Error Mitigation: An open-source software approach"*. @nathanshammah
+- September 13th, 2022 - [Quantum Africa 6 Conference](https://qa.eaifr.org/), *"Quantum Error Mitigation: An open-source software approach"*. @nathanshammah
 - September 22nd, 2022 - [IEEE Quantum Week](https://qce.quantum.ieee.org/2022/), [Workshop on quantum IR](https://qce.quantum.ieee.org/2022/workshops-program/#alexandermccaskey), *"Mitiq: A cross-platform error mitigation toolkit"*. @andreamari
 
 ## Past Talks
