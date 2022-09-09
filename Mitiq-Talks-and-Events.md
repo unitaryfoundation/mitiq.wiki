@@ -2,13 +2,14 @@ A list of talks and events where Mitiq is being illustrated to the research comm
 
 ## Upcoming Talks
 
+- September 15th, 2022 - [Quantum Africa 6 Conference](https://qa.eaifr.org/), *"Quantum Error Mitigation: An open-source software approach"*. @nathanshammah
 - September 22nd, 2022 - [IEEE Quantum Week](https://qce.quantum.ieee.org/2022/), [Workshop on quantum IR](https://qce.quantum.ieee.org/2022/workshops-program/#alexandermccaskey), *"Mitiq: A cross-platform error mitigation toolkit"*. @andreamari
 
 ## Past Talks
 
 ### 2022
 
-- August 15th, 2022 - [WOMANIUM QUANTUM : DAY 37 ❯ INVESTMENTS IN QUANTUM OPEN SOURCE : UNITARY FUND](https://www.youtube.com/watch?v=3LAHjmSuyO8&list=PL-VMs2BCTI_lklMMfY4iMdETT19rgZe5o) @Misty-W
+- August 15th, 2022 - [WOMANIUM QUANTUM: DAY 37 ❯ INVESTMENTS IN QUANTUM OPEN SOURCE : UNITARY FUND](https://www.youtube.com/watch?v=3LAHjmSuyO8&list=PL-VMs2BCTI_lklMMfY4iMdETT19rgZe5o) @Misty-W
 
 - July 28th, 2022 - [GGI Summer School - SQMS](https://www.ggi.infn.it/showevent.pl?id=436), hands-on lab on Mitiq. [Jupyter notebooks](https://www.ggi.infn.it/talkfiles/bonuses/bonus6073.zip). [Video](https://www.youtube.com/watch?v=rrDWm1dDdNk&list=PL1CFLtxeIrQoQFWjMgSAE_dkrCNT8pA6f&index=13). @andreamari
 - July 28th, 2022 - [GGI Summer School - SQMS](https://www.ggi.infn.it/showevent.pl?id=436), lecture on Quantum Error Mitigation. [Slides](https://www.ggi.infn.it/talkfiles/slides/slides6070.pdf). [Video](https://www.youtube.com/watch?v=57T29hewkok&list=PL1CFLtxeIrQoQFWjMgSAE_dkrCNT8pA6f&index=1). @nathanshammah
