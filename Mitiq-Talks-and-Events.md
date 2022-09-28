@@ -1,16 +1,12 @@
 A list of talks and events where Mitiq is being illustrated to the research community and where the developers can receive feedback: 
 
-## Upcoming Talks
-
-- September 13th, 2022 - [Quantum Africa 6 Conference](https://qa.eaifr.org/), *"Quantum Error Mitigation: An open-source software approach"*. @nathanshammah
-- September 22nd, 2022 - [IEEE Quantum Week](https://qce.quantum.ieee.org/2022/), [Workshop on quantum IR](https://qce.quantum.ieee.org/2022/workshops-program/#alexandermccaskey), *"Mitiq: A cross-platform error mitigation toolkit"*. @andreamari
-
-## Past Talks
+## Talks
 
 ### 2022
 
+- September 22nd, 2022 - [IEEE Quantum Week](https://qce.quantum.ieee.org/2022/), [Workshop on quantum IR](https://qce.quantum.ieee.org/2022/workshops-program/#alexandermccaskey), *"Mitiq: A cross-platform error mitigation toolkit"*. @andreamari
+- September 13th, 2022 - [Quantum Africa 6 Conference](https://qa.eaifr.org/), *"Quantum Error Mitigation: An open-source software approach"*. @nathanshammah
 - August 15th, 2022 - [WOMANIUM QUANTUM: DAY 37 ❯ INVESTMENTS IN QUANTUM OPEN SOURCE : UNITARY FUND](https://www.youtube.com/watch?v=3LAHjmSuyO8&list=PL-VMs2BCTI_lklMMfY4iMdETT19rgZe5o) @Misty-W
-
 - July 28th, 2022 - [GGI Summer School - SQMS](https://www.ggi.infn.it/showevent.pl?id=436), hands-on lab on Mitiq. [Jupyter notebooks](https://www.ggi.infn.it/talkfiles/bonuses/bonus6073.zip). [Video](https://www.youtube.com/watch?v=rrDWm1dDdNk&list=PL1CFLtxeIrQoQFWjMgSAE_dkrCNT8pA6f&index=13). @andreamari
 - July 28th, 2022 - [GGI Summer School - SQMS](https://www.ggi.infn.it/showevent.pl?id=436), lecture on Quantum Error Mitigation. [Slides](https://www.ggi.infn.it/talkfiles/slides/slides6070.pdf). [Video](https://www.youtube.com/watch?v=57T29hewkok&list=PL1CFLtxeIrQoQFWjMgSAE_dkrCNT8pA6f&index=1). @nathanshammah
 - July 13th, 2022 - Deloitte Quantum USA, talk for internal research group, *"Error mitigation with Mitiq:
@@ -23,6 +19,7 @@ Current status and roadmap"*. @andreamari
 - February 17th, 2022 - [QHack 2022](https://qhack.ai/schedule), Mitiq: a Python library for quantum error mitigation. @andreamari
 
 ### 2021
+
 - December 3rd, 2021: Qiskit Seminar Series - [Digital Error Mitigation with Mitiq](https://youtu.be/QK3Vkn2MCCg). @andreamari
 - June 29th, 2021: Talk at the Galileo Galileo Summer School - [Quantum Computing and Sensing](https://www.ggi.infn.it/showevent.pl?id=402)
 - June 22nd, 2021: Talk at the Second International workshop on Programming Languages for Quantum Computing, [PlanQC 2021](https://pldi21.sigplan.org/home/planqc-2021). @andreamari 
@@ -30,6 +27,7 @@ Current status and roadmap"*. @andreamari
 - January 26th, 2021: [Mitiq - Quantum error mitigation in practice](https://twitter.com/QRSToronto/status/1356584774819840002?s=20), Quantum Research Seminars Toronto.
 
 ### 2020
+
 - December 8th, 2020: 3:00pm UTC: Talk to Chalmers University of Technology (Host: Anton Frisk Kockum). @rmlarose and @nathanshammah
 - December 3rd, 2020: 7:00am UTC: Talk to Entropica Labs. @andreamari and @nathanshammah
 - November 26th, 2020, 1:00pm UTC: University of Milan [qsem seminar](https://sites.unimi.it/aqm/seminar-by-nathan-shammah/), @nathanshammah.
