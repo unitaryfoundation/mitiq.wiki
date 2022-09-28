@@ -57,6 +57,5 @@ Welcome to the mitiq wiki!
 - **Mitiq Maintenance and enhancements**: Identify and fix at least 6 open issues with a high-priority label (p0 or p1). 
 
 
-## Talks and Events 
-- Workshops: [JupyterHub-based Alpha preview](https://github.com/unitaryfund/mitiq/wiki/Mitiq-alpha-preview:-remote-workshop)
+## Talks
 - [List of Talks](https://github.com/unitaryfund/mitiq/wiki/Mitiq-Talks-and-Events).
