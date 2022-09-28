@@ -12,6 +12,7 @@ Here is a collection of acronyms one may come across while working with/contribu
 | DDD | Dynamical Digital Decoupling |
 | QIR | Quantum Intermediate Representation |
 | QVM | Quantum Virtual Machine |
+| REM | Readout Error Mitigation |
 
 ## Dev
 
