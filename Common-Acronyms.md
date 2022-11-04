@@ -21,5 +21,4 @@ Here is a collection of acronyms one may come across while working with/contribu
 | RFC | Request For Comments |
 | MEP | Mitiq Enhancement Proposal |
 | TOC | Table Of Contents |
-| QVM | Quantum Virtual Machine |
 | RTD | Read The Docs |
