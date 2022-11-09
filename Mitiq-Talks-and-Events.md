@@ -4,6 +4,10 @@ A list of talks and events where Mitiq is being illustrated to the research comm
 
 ### 2022
 
+- October 28th, 2022 - Harvard University, *"Quantum error mitigation and simulation with open source tools"*. [Link](https://docs.google.com/presentation/d/1uUxY7dW8v5Di_xN9OteednKFF1E_OLpxwzvve7psh24/edit?usp=sharing) @nathanshammah
+- October 24th, 2022 - IBM Research NYC, *"“Out-of-the-box” quantum error mitigation with Mitiq"*. @nathanshammah
+- October 21st, 2022 - Super.tech & ColdQuanta, *"“Out-of-the-box” quantum error mitigation with Mitiq"*. @nathanshammah
+- October 20th, 2022 - Northwestern University, *"The Mitiq open-source ecosystem for quantum error mitigation"*. @nathanshammah
 - September 22nd, 2022 - [IEEE Quantum Week](https://qce.quantum.ieee.org/2022/), [Workshop on quantum IR](https://qce.quantum.ieee.org/2022/workshops-program/#alexandermccaskey), *"Mitiq: A cross-platform error mitigation toolkit"*. @andreamari
 - September 13th, 2022 - [Quantum Africa 6 Conference](https://qa.eaifr.org/), *"Quantum Error Mitigation: An open-source software approach"*. @nathanshammah
 - August 15th, 2022 - [WOMANIUM QUANTUM: DAY 37 ❯ INVESTMENTS IN QUANTUM OPEN SOURCE : UNITARY FUND](https://www.youtube.com/watch?v=3LAHjmSuyO8&list=PL-VMs2BCTI_lklMMfY4iMdETT19rgZe5o) @Misty-W
