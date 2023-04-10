@@ -2,6 +2,10 @@ A list of talks and events where Mitiq is being illustrated to the research comm
 
 ## Talks
 
+### 2023
+
+- March 9th, 2023 - Qiskit Demo Days, _"Updates from Mitiq"_. @nathanshammah [Link](https://github.com/Qiskit/feedback/wiki/Qiskit-DemoDays#mar-9-2023)
+
 ### 2022
 
 - November 29th, 2022 - Center for Research in Computing, National Polytechnic Institute Mexico, _"Quantum Error Mitigation with Mitiq"_. @natestemen
