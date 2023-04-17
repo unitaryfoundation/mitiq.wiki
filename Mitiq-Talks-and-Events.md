@@ -4,7 +4,9 @@ A list of talks and events where Mitiq is being illustrated to the research comm
 
 ### 2023
 
-- March 30th, 2023 - ARQC All Hands, _"Quantum Error Mitigation with Mitiq"_ [poster]. @natestemen
+- March 31st, 2023 - [ARQC All Hands](https://sites.google.com/lbl.gov/arqc-all-hands-berkeley/), _"Updates from Mitiq"_ @nathan Shammah
+- March 30th, 2023 - [ARQC All Hands](https://sites.google.com/lbl.gov/arqc-all-hands-berkeley/), _"Extending error mitigation techniques in Mitiq"_ [poster] @misty-w
+- March 30th, 2023 - [ARQC All Hands](https://sites.google.com/lbl.gov/arqc-all-hands-berkeley/), _"Quantum Error Mitigation with Mitiq"_ [poster] @natestemen
 - March 9th, 2023 - Qiskit Demo Days, _"Updates from Mitiq"_. @nathanshammah [Link](https://github.com/Qiskit/feedback/wiki/Qiskit-DemoDays#mar-9-2023)
 
 ### 2022
