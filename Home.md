@@ -8,15 +8,17 @@ Welcome to the mitiq wiki!
     - Probabilistic Error Cancellation (PEC)
     - Clifford Data Regression
     - Digital Dynamical Decoupling
-
-- **Planned**: 
     - Readout error mitigation
     - Learning-based PEC
+    - Pauli twirling
+
+- **Planned**: 
+    - Robust shadow estimation
+    - Quantum subspace expansion
 
 - **Candidates for the future (not planned)**:
     - Noise-Extended Probabilistic Error Cancellation ([NEPEC](https://arxiv.org/abs/2108.02237))
     - Symmetry-based techniques, such as: Error Suppression by Derangement / Virtual Distillation, Symmetry Verification.
-    - Pauli twirling / randomized compiling
     - Entanglement forging / circuit knitting
 
 ### Integrations / APIs
@@ -31,9 +33,15 @@ Welcome to the mitiq wiki!
     - QuTiP
     - OpenPulse
 
-## Mitiq 2022 Roadmap
+## Mitiq 2023 Roadmap
 **Mission**: Make error mitigation easily available to everyone running programs on quantum computers.
 **Objective**: Mitiq should be so effective that every quantum program should compile through mitiq.
+
+- Robust shadow estimation
+- Quantum subspace expansion
+- Mitiq supports automatic quantum error mitigation calibration and choice of error-mitigation techniques (ZNE, PEC)
+
+## Mitiq 2022 Roadmap
 
 ### Q1 
 - **Scope and prototype Dynamical Decoupling (DD)**: Literature Review. Notebooks. Write a function which inserts spin echoes on idle qubits in a Cirq circuit that shows some possible improvement in estimated expectation values.
