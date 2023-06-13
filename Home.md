@@ -1,6 +1,6 @@
 Welcome to the mitiq wiki!
 
-## Mitiq Roadmap (summary, look [here](#Mitiq-2022-Roadmap) for 2022 planning)
+## Mitiq Roadmap (summary, look [here](#Mitiq-2023-Roadmap) for 2023 planning)
 
 ### Error mitigation techniques:
 - **Current**: 
