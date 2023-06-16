@@ -4,7 +4,7 @@ A list of talks and events where Mitiq is being illustrated to the research comm
 
 ### 2023
 - June 4th, 2023 - [NISQAH Conference](https://nisqah2023.huji.ac.il/), _"Digital error mitigation techniques and software tools"_ @nathan Shammah
-- June 3rd, 2023 - [SQUID](https://www.quantumcoalition.io/overview), _"Quantum Error Mitigation with Mitiq and quantum software with Unitary Fund"_ @natestemen
+- June 3rd, 2023 - [SQUID](https://www.quantumcoalition.io/overview), _"Quantum Error Mitigation with Mitiq and quantum software with Unitary Fund"_ @natestemen [[video](https://www.youtube.com/watch?v=aFPmktTtuRc)]
 - May 29th, 2023 - [QIQT Conference](https://qiqt2023.org/), _"Recent Techniques in Quantum Error Mitigation"_ @nathan Shammah
 - May 13th, 2023 - [Silicon Valley Quantum Computing Meetup](https://youtu.be/IpJBgIITJHg), _"Unitary Fund: Building the Open Quantum Technology Ecosystem "_ @Misty-W
 - May 2nd, 2023 - [MSc course in AI for Science and Technology UNIMI-UNIMIB-UNIPV
