@@ -9,7 +9,7 @@ A list of talks and events where Mitiq is being illustrated to the research comm
 - May 13th, 2023 - [Silicon Valley Quantum Computing Meetup](https://youtu.be/IpJBgIITJHg), _"Unitary Fund: Building the Open Quantum Technology Ecosystem "_ @Misty-W
 - May 2nd, 2023 - [MSc course in AI for Science and Technology UNIMI-UNIMIB-UNIPV
 ](https://en.unimib.it/graduate/artificial-intelligence), _"Quantum Error Mitigation: Lecture + Hands-on Lab"_ @nathan Shammah
-- April 28th, 2023 - [PyData Seattle](https://pydata.org/seattle2023/), _"Growing the open source quantum ecosystem"_ @natestemen
+- April 28th, 2023 - [PyData Seattle](https://pydata.org/seattle2023/), _"Growing the open source quantum ecosystem"_ @natestemen [[video](https://www.youtube.com/watch?v=8ZfyOUuBv3g)]
 - March 31st, 2023 - [ARQC All Hands](https://sites.google.com/lbl.gov/arqc-all-hands-berkeley/), _"Updates from Mitiq"_ @nathan Shammah
 - March 30th, 2023 - [ARQC All Hands](https://sites.google.com/lbl.gov/arqc-all-hands-berkeley/), _"Extending error mitigation techniques in Mitiq"_ [poster] @Misty-w
 - March 30th, 2023 - [ARQC All Hands](https://sites.google.com/lbl.gov/arqc-all-hands-berkeley/), _"Quantum Error Mitigation with Mitiq"_ [poster] @natestemen
