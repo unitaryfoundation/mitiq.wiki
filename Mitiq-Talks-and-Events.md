@@ -58,7 +58,8 @@ Current status and roadmap"*. @andreamari
 - August 27th, 2020: SchWARMA <> Mitiq @ APL, Johns Hopkins.
 - June 24th, 2020: [Mitiq Alpha Preview Interactive Workshop](https://github.com/unitaryfund/mitiq/wiki/Mitiq-alpha-preview:-remote-workshop).
 
+---
 
-Join the Mitiq community for discussions and questions on Unitary Fund's Discord server, in the #mitiq channel, at [discord.unitary.fund](http://discord.unitary.fund).
+Join the Mitiq community for discussions and questions on Unitary Fund's Discord server, in the `#mitiq` channel, at [discord.unitary.fund](http://discord.unitary.fund).
 
-Should a date and event be added to the list? Are you and your research group interested in knowing more? Do not hesitate to get contact with the Unitary Labs team at info@unitary.fund.
+Should a date and event be added to the list? Are you and your research group interested in knowing more? Do not hesitate to get contact with the Unitary Labs team at [`info@unitary.fund`](mailto:info@unitary.fund).
