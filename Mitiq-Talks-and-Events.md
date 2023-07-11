@@ -1,8 +1,7 @@
 A list of talks and events where Mitiq is being illustrated to the research community and where the developers can receive feedback: 
 
-## Talks
+## 2023
 
-### 2023
 - June 4th, 2023 - [NISQAH Conference](https://nisqah2023.huji.ac.il/), _"Digital error mitigation techniques and software tools"_ @nathan Shammah [video](https://www.youtube.com/watch?v=H8Bab_gBeaA&list=PL5gFcxvUTKgN5ko-K_yd9jUoKmXJKrwnt&index=8)
 - June 3rd, 2023 - [SQUID](https://www.quantumcoalition.io/overview), _"Quantum Error Mitigation with Mitiq and quantum software with Unitary Fund"_ @natestemen [[video](https://www.youtube.com/watch?v=aFPmktTtuRc)]
 - May 29th, 2023 - [QIQT Conference](https://qiqt2023.org/), _"Recent Techniques in Quantum Error Mitigation"_ @nathan Shammah
@@ -15,7 +14,7 @@ A list of talks and events where Mitiq is being illustrated to the research comm
 - March 30th, 2023 - [ARQC All Hands](https://sites.google.com/lbl.gov/arqc-all-hands-berkeley/), _"Quantum Error Mitigation with Mitiq"_ [poster] @natestemen
 - March 9th, 2023 - Qiskit Demo Days, _"Updates from Mitiq"_. @nathanshammah [Link](https://github.com/Qiskit/feedback/wiki/Qiskit-DemoDays#mar-9-2023)
 
-### 2022
+## 2022
 
 - November 29th, 2022 - Center for Research in Computing, National Polytechnic Institute Mexico, _"Quantum Error Mitigation with Mitiq"_. @natestemen
 - October 28th, 2022 - Harvard University, *"Quantum error mitigation and simulation with open source tools"*. [Link](https://docs.google.com/presentation/d/1uUxY7dW8v5Di_xN9OteednKFF1E_OLpxwzvve7psh24/edit?usp=sharing) @nathanshammah
@@ -36,7 +35,7 @@ Current status and roadmap"*. @andreamari
 - May 18th-20th, 2022 - [QSC/SQMS Quantum Algorithms Workshop](https://cquic.unm.edu/events/2022/05/qaw.html), University of New Mexico (and online on Zoom as a free workshop), "Quantum Error Mitigation on NISQ computers and simulators". @nathanshammah
 - February 17th, 2022 - [QHack 2022](https://qhack.ai/schedule), Mitiq: a Python library for quantum error mitigation. @andreamari
 
-### 2021
+## 2021
 
 - December 3rd, 2021: Qiskit Seminar Series - [Digital Error Mitigation with Mitiq](https://youtu.be/QK3Vkn2MCCg). @andreamari
 - June 29th, 2021: Talk at the Galileo Galileo Summer School - [Quantum Computing and Sensing](https://www.ggi.infn.it/showevent.pl?id=402)
@@ -44,7 +43,7 @@ Current status and roadmap"*. @andreamari
 - March 15th-19th, 2021: Two talks at the APS March Meeting, Session C33 and [E33](https://meetings.aps.org/Meeting/MAR21/Session/E33).  @ryanlarose ("Methods and benchmarks for error mitigation techniques on noisy quantum computers", March 15th) and @andreamari ("Quantum error mitigation in the presence of time-correlated noise", March 16th)
 - January 26th, 2021: [Mitiq - Quantum error mitigation in practice](https://twitter.com/QRSToronto/status/1356584774819840002?s=20), Quantum Research Seminars Toronto.
 
-### 2020
+## 2020
 
 - December 8th, 2020: 3:00pm UTC: Talk to Chalmers University of Technology (Host: Anton Frisk Kockum). @rmlarose and @nathanshammah
 - December 3rd, 2020: 7:00am UTC: Talk to Entropica Labs. @andreamari and @nathanshammah
@@ -60,6 +59,6 @@ Current status and roadmap"*. @andreamari
 - June 24th, 2020: [Mitiq Alpha Preview Interactive Workshop](https://github.com/unitaryfund/mitiq/wiki/Mitiq-alpha-preview:-remote-workshop).
 
 
-Join the Mitiq community for discussions and questions on Unitary Fund's Discord server, in the #mitiq channel, at [discord.unitary.fund](https://discord.unitary.fund).
+Join the Mitiq community for discussions and questions on Unitary Fund's Discord server, in the #mitiq channel, at [discord.unitary.fund](http://discord.unitary.fund).
 
 Should a date and event be added to the list? Are you and your research group interested in knowing more? Do not hesitate to get contact with the Unitary Labs team at info@unitary.fund.
