@@ -22,3 +22,5 @@ Here is a collection of acronyms one may come across while working with/contribu
 | MEP | Mitiq Enhancement Proposal |
 | TOC | Table Of Contents |
 | RTD | Read The Docs |
+| CI  | Continuous Integration |
+| CD  | Continuous Deployment |
