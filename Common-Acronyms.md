@@ -15,6 +15,7 @@ Here is a collection of acronyms one may come across while working with/contribu
 | REM | Readout Error Mitigation |
 | QSE | Quantum Subspace Expansion |
 | RSE | Robust Shadow Estimation |
+| PT  | Pauli Twirling |
 
 ## Dev
 
