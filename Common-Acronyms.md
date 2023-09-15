@@ -13,6 +13,8 @@ Here is a collection of acronyms one may come across while working with/contribu
 | QIR | Quantum Intermediate Representation |
 | QVM | Quantum Virtual Machine |
 | REM | Readout Error Mitigation |
+| QSE | Quantum Subspace Expansion |
+| RSE | Robust Shadow Estimation |
 
 ## Dev
 
