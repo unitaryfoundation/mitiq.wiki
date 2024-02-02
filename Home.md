@@ -1,49 +1,44 @@
 Welcome to the mitiq wiki!
 
-## Mitiq Roadmap (summary, look [here](#Mitiq-2023-Roadmap) for 2023 planning)
+**Mission**: Make error mitigation easily available to everyone running programs on quantum computers.
+**Objective**: Mitiq should be so effective that every quantum program should compile through mitiq.
+
+## Mitiq 2024 Roadmap 
+- Make compilation tools more modular and composable: ZNE's folding/LRE, DDD, PT  
+- Simplify noise-aware mitigation with tutorials, guidelines, integrations (noise characterization)
+- Add two new techniques to Mitiq
+- Organize a quantum error mitigation workshop
 
 ### Error mitigation techniques:
 - **Current**: 
-    - Zero-Noise Extrapolation (ZNE)
-    - Probabilistic Error Cancellation (PEC)
-    - Clifford Data Regression
-    - Digital Dynamical Decoupling
-    - Readout error mitigation
+    - Clifford Data Regression (CDR)
+    - Digital Dynamical Decoupling (DDD)
     - Learning-based PEC
-    - Pauli twirling
+    - Pauli twirling (PT)
+    - Probabilistic Error Cancellation (PEC)
+    - Quantum subspace expansion (QSE)
+    - Readout error mitigation (REM)
+    - Robust shadow estimation (shadows)
+    - Zero-Noise Extrapolation (ZNE)
 
-- **Planned**: 
-    - Robust shadow estimation
-    - Quantum subspace expansion
 
-- **Candidates for the future (not planned)**:
+- **Candidates for the future**:
     - Noise-Extended Probabilistic Error Cancellation ([NEPEC](https://arxiv.org/abs/2108.02237))
     - Other symmetry-based techniques, such as: Error Suppression by Derangement / Virtual Distillation, Symmetry Verification.
     - Entanglement forging / circuit knitting
 
 ### Integrations / APIs
 - **Current**: 
-    - Cirq
-    - Qiskit
-    - PyQuil
+    - Cirq (core representation for Mitiq)
     - Braket
+    - Qibo
+    - Qiskit
     - PennyLane
+    - PyQuil
 
 - **Candidate**:
     - QuTiP
     - OpenPulse
-
-## Mitiq 2023 Roadmap
-**Mission**: Make error mitigation easily available to everyone running programs on quantum computers.
-**Objective**: Mitiq should be so effective that every quantum program should compile through mitiq.
-
-Support the following techniques and features:
-
-- Add robust shadow estimation
-- Add quantum subspace expansion
-- Mitiq supports automatic quantum error mitigation calibration and choice of error-mitigation techniques (ZNE, PEC)
-- Combining different error mitigation techniques (add tutorials, documentation, workflows)
-
 
 ## Talks
 - [List of Talks](https://github.com/unitaryfund/mitiq/wiki/Mitiq-Talks-and-Events).
