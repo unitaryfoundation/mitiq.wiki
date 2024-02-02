@@ -1,6 +1,7 @@
 Welcome to the mitiq wiki!
 
 **Mission**: Make error mitigation easily available to everyone running programs on quantum computers.
+
 **Objective**: Mitiq should be so effective that every quantum program should compile through mitiq.
 
 ## Mitiq 2024 Roadmap 
