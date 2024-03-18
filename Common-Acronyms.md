@@ -27,3 +27,6 @@ Here is a collection of acronyms one may come across while working with/contribu
 | RTD | Read The Docs |
 | CI  | Continuous Integration |
 | CD  | Continuous Deployment |
+
+## Misc
+| OSE | Open Source Ecosystem
