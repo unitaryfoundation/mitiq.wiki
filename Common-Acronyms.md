@@ -32,3 +32,4 @@ Here is a collection of acronyms one may come across while working with/contribu
 | Acronym | Meaning |
 | --- | --- |
 | OSE | Open Source Ecosystem |
+| BoF | [Birds of a Feather](https://en.wiktionary.org/wiki/birds-of-a-feather_session)
