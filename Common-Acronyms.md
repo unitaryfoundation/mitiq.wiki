@@ -29,4 +29,6 @@ Here is a collection of acronyms one may come across while working with/contribu
 | CD  | Continuous Deployment |
 
 ## Misc
-| OSE | Open Source Ecosystem
+| Acronym | Meaning |
+| --- | --- |
+| OSE | Open Source Ecosystem |
