@@ -1,5 +1,9 @@
 A list of talks and events where Mitiq is being illustrated to the research community and where the developers can receive feedback: 
 
+## 2024
+
+- March 13, 2024 - [QRISE](https://www.quantumcoalition.io/), _"Error Mitigation with Mitiq"_ @natestemen [[video](https://www.youtube.com/watch?v=wc6EJ3ps2DU)]
+
 ## 2023
 
 - June 4th, 2023 - [NISQAH Conference](https://nisqah2023.huji.ac.il/), _"Digital error mitigation techniques and software tools"_ @nathanshammah [video](https://www.youtube.com/watch?v=H8Bab_gBeaA&list=PL5gFcxvUTKgN5ko-K_yd9jUoKmXJKrwnt&index=8)
