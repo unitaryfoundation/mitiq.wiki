@@ -37,7 +37,7 @@ Current status and roadmap"*. @andreamari
 - June 1st-3rd, 2022 - [2022 Quantum Science Days](https://qworld.net/qscience-days-2022/) by QWorld, Online free event, "* Quantum Error Mitigation with the Mitiq open-source project
 *". @nathanshammah
 - May 18th-20th, 2022 - [QSC/SQMS Quantum Algorithms Workshop](https://cquic.unm.edu/events/2022/05/qaw.html), University of New Mexico (and online on Zoom as a free workshop), "Quantum Error Mitigation on NISQ computers and simulators". @nathanshammah
-- February 17th, 2022 - [QHack 2022](https://qhack.ai/schedule), Mitiq: a Python library for quantum error mitigation. @andreamari
+- February 17th, 2022 - [QHack 2022](https://qhack.ai), Mitiq: a Python library for quantum error mitigation. @andreamari
 
 ## 2021
 
