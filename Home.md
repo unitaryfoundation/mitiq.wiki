@@ -35,17 +35,20 @@ Welcome to the mitiq wiki!
 - Entanglement forging / circuit knitting
 
 ## Integrations / APIs
-- **Current**: 
-    - Cirq (core representation for Mitiq)
-    - Braket
-    - Qibo
-    - Qiskit
-    - PennyLane
-    - PyQuil
 
-- **Candidate**:
-    - QuTiP
-    - OpenPulse
+### Current
+
+- Cirq (core representation for Mitiq)
+- Braket
+- Qibo
+- Qiskit
+- PennyLane
+- PyQuil
+
+### Candidate
+
+- QuTiP
+- OpenPulse
 
 ## Talks
 - [List of Talks](https://github.com/unitaryfund/mitiq/wiki/Mitiq-Talks-and-Events).
