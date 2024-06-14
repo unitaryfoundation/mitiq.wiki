@@ -1,8 +1,8 @@
 A list of talks and events where Mitiq is being illustrated to the research community and where the developers can receive feedback: 
 
 ## 2024
-- June 13, 2023 - [Introduction to Quantum Reserach for Girls](https://beyondresearch.physicsbeyond.com/iqrg-2/) _"Error mitigation, research, and open quantum technology"_ @Misty-W [slides](https://docs.google.com/presentation/d/1283qVcpY_EP7abt719PGD2K1qSrDnyL7HFPp87KdppA/edit#slide=id.p)
-- March 13, 2024 - [QRISE](https://www.quantumcoalition.io/), _"[Error mitigation, research, and open quantum technology](https://docs.google.com/presentation/d/1283qVcpY_EP7abt719PGD2K1qSrDnyL7HFPp87KdppA/edit#slide=id.p)"_ @natestemen [[video](https://www.youtube.com/watch?v=wc6EJ3ps2DU)]
+
+- March 13, 2024 - [QRISE](https://www.quantumcoalition.io/), _"Error Mitigation with Mitiq"_ @natestemen [[video](https://www.youtube.com/watch?v=wc6EJ3ps2DU)]
 
 ## 2023
 
