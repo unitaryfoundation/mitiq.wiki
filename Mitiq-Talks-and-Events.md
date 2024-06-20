@@ -1,11 +1,15 @@
 A list of talks and events where Mitiq is being illustrated to the research community and where the developers can receive feedback: 
 
 ## 2024
-- June 14, 2024 - [Introduction to Quantum Research for Girls](https://beyondresearch.physicsbeyond.com/iqrg-2/) _"Error mitigation, research, and open quantum technology"_ [[slides]](https://docs.google.com/presentation/d/1283qVcpY_EP7abt719PGD2K1qSrDnyL7HFPp87KdppA/edit#slide=id.p)
+- June 14, 2024 - [Introduction to Quantum Research for Girls](https://beyondresearch.physicsbeyond.com/iqrg-2/) _"Error mitigation, research, and open quantum technology"_ [[slides](https://docs.google.com/presentation/d/1283qVcpY_EP7abt719PGD2K1qSrDnyL7HFPp87KdppA/edit#slide=id.p)]
 - March 13, 2024 - [QRISE](https://www.quantumcoalition.io/), _"Error Mitigation with Mitiq"_ @natestemen [[video](https://www.youtube.com/watch?v=wc6EJ3ps2DU)]
+- March 6, 2024 - APS March Meeting Invited Talk _"Zero Noise Extrapolation on Logical Qubits by Scaling the Distance of Quantum Error
+Correction Codes"_ @Misty-W [[slides](https://docs.google.com/presentation/d/1Ae-vPFivvwQzcerGMqIUeocC5WQxxu6X0MIB3gFVoRs)]
 
 ## 2023
-
+- September 20, 2023 [IEEE Quantum Week Technical Paper Presentation](https://qce.quantum.ieee.org/2023/technical-papers-program/): _"Zero Noise Extrapolation on Logical Qubits by Scaling the Distance of Quantum Error Correction Codes"_, @Misty-W [[slides](https://docs.google.com/presentation/d/1c9PhGv8witH_wJ0EXKgwXw4tvF7bfLctpHELUiEYalA/edit?usp=sharing)]
+- September 18, 2023 IEEE Quantum Week Tutorial: [_"A Deep-dive into Mitiq, a Software Package for Error Mitigation on Noisy Quantum Computers_"](https://qce.quantum.ieee.org/2023/tutorials-program/#overview-tut08), @natestemen & @Misty-W, [[slides part 2](https://docs.google.com/presentation/d/17wy-cIIypWpxsHTaKztLIJMOXZhCZ29n2P010x9p_Uk/edit#slide=id.g2454a4e36e4_0_0)], [[notebooks](https://github.com/unitaryfund/mitiq-tutorial)]
+- September 17, 2023 IEEE Quantum Week Workshop: ["Practical quantum error correction and fault-tolerant quantum computing: a full-stack approach"](https://qce.quantum.ieee.org/2023/workshops-program/), _"Quantum Error Minimization"_ , @Misty-W, [[slides](https://docs.google.com/presentation/d/1d4xOt2ACp-CzkDPrAgmeSlN8qfNHq9o-K6jJTMcPoWg)]
 - June 4th, 2023 - [NISQAH Conference](https://nisqah2023.huji.ac.il/), _"Digital error mitigation techniques and software tools"_ @nathanshammah [video](https://www.youtube.com/watch?v=H8Bab_gBeaA&list=PL5gFcxvUTKgN5ko-K_yd9jUoKmXJKrwnt&index=8)
 - June 3rd, 2023 - [SQUID](https://www.quantumcoalition.io/squid2023), _"Quantum Error Mitigation with Mitiq and quantum software with Unitary Fund"_ @natestemen [[video](https://www.youtube.com/watch?v=aFPmktTtuRc)]
 - May 29th, 2023 - [QIQT Conference](https://qiqt2023.org/), _"Recent Techniques in Quantum Error Mitigation"_ @nathanshammah
