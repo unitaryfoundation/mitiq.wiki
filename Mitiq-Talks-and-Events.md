@@ -1,6 +1,11 @@
 A list of talks and events where Mitiq is being illustrated to the research community and where the developers can receive feedback: 
 
 ## 2024
+- September 20, 2024 - QCE24 at IEEE Quantum Week, Montreal, Quebec, Canada, [link](https://qce.quantum.ieee.org/2024/program/tutorials-abstracts/), _"TUT30 — Interoperable Quantum Error Mitigation for Tomorrow's Quantum Computing Stack"_ 
+ [link](https://qce.quantum.ieee.org/2024/tutorials-program/), @purvathakre Brian Goldsmith @jordandsullivan @nathanshammah
+- September 8-12, 2024 - UnitaryCON, AAlto University, Finland
+- August 17, 2024 - Mitiq Workshop at the Numerical Methods in Quantum Information Science Summer School, U. Massachusetts Amherst, [website](https://qnumerics.org/) [blog post](https://unitary.fund/posts/2024_mitiq_workshop/) @Misty-W @nathanshammah @natestemen @cosenal @jordandsullivan @purvathakre
+- June 24, 2024 - Workshop on Quantum Software at the Programming Language Design and Implementation (PLDI) Conference,[link](https://pldi24.sigplan.org/home/wqs-2024), Keynote Talk, _"Mitiq, a toolbox for quantum error mitigation and error suppression"_ @nathanshammah [[slides](https://docs.google.com/presentation/d/1OdLWiw1bVlBqjixTCAn6fIRahmWBTM8UkrUxI_qS5Tw/edit)]
 - June 14, 2024 - [Introduction to Quantum Research for Girls](https://beyondresearch.physicsbeyond.com/iqrg-2/) _"Error mitigation, research, and open quantum technology"_ [[slides](https://docs.google.com/presentation/d/1283qVcpY_EP7abt719PGD2K1qSrDnyL7HFPp87KdppA/edit#slide=id.p)]
 - March 13, 2024 - [QRISE](https://www.quantumcoalition.io/), _"Error Mitigation with Mitiq"_ @natestemen [[video](https://www.youtube.com/watch?v=wc6EJ3ps2DU)]
 - March 6, 2024 - APS March Meeting Invited Talk _"Zero Noise Extrapolation on Logical Qubits by Scaling the Distance of Quantum Error
