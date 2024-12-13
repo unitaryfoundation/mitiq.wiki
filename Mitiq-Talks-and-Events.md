@@ -1,7 +1,6 @@
 A list of talks and events where Mitiq is being illustrated to the research community and where the developers can receive feedback: 
 
 ## 2024
-- December 2, 2024 — E-learning African International School on Quantum Science and Technology ([ELAIS-QST](https://kems.knust.edu.gh/event/40/)) 2024/25] «Error Mitigation and Mitiq» [slides](## 2024
 - December 2, 2024 — E-learning African International School on Quantum Science and Technology ([ELAIS-QST](https://kems.knust.edu.gh/event/40/)) 2024/25] «Error Mitigation and Mitiq», [slides](https://docs.google.com/presentation/) by @cosenal @jordandsullivan (invited by Dr. Henry Martin)
 - September 20, 2024 - QCE24 at IEEE Quantum Week, Montreal, Quebec, Canada, [link](https://qce.quantum.ieee.org/2024/program/tutorials-abstracts/), _"TUT30 — Interoperable Quantum Error Mitigation for Tomorrow's Quantum Computing Stack"_ 
  [link](https://qce.quantum.ieee.org/2024/tutorials-program/), @purvathakre Brian Goldsmith @jordandsullivan @nathanshammah
