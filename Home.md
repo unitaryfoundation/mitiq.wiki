@@ -4,8 +4,13 @@ Welcome to the mitiq wiki!
 
 **Objective**: Mitiq should be so effective that every quantum program should compile through mitiq.
 
-## Mitiq 2024 Roadmap 
-- Make compilation tools more modular and composable: ZNE's folding/LRE, DDD, PT  
+## Mitiq 2025 Roadmap
+
+_coming soon!_
+
+## Mitiq 2024 Roadmap
+
+- Make compilation tools more modular and composable: ZNE's folding/LRE, DDD, PT
 - Simplify noise-aware mitigation with tutorials, guidelines, integrations (noise characterization)
 - Add two new techniques to Mitiq
 - Organize a quantum error mitigation workshop
