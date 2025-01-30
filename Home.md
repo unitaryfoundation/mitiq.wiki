@@ -27,8 +27,14 @@ gantt
     Scoping                  :rr_scope, 2025-03-01, 21d
     Implementation           :60d
 
+    section Shadows Revamp
+    Capstone course          :2025-03-31, 10w
+
+    section unitaryHACK
+    hackathon                :2025-06-01, 15d
+
     section New QEM technique
-    Planning                 :new_scope, 2025-06-01, 30d
+    Planning                 :new_scope, 2025-07-01, 30d
 ```
 
 
