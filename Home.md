@@ -38,13 +38,6 @@ gantt
 ```
 
 
-## Mitiq 2024 Roadmap
-
-- Make compilation tools more modular and composable: ZNE's folding/LRE, DDD, PT
-- Simplify noise-aware mitigation with tutorials, guidelines, integrations (noise characterization)
-- Add two new techniques to Mitiq
-- Organize a quantum error mitigation workshop
-
 ## Error mitigation techniques:
 
 ### Current
