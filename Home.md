@@ -14,7 +14,7 @@ gantt
     tickInterval 1month
 
     section Virtual Distillation
-    Code Implementation       :active, vd_code, 2025-01-06, 2025-02-28
+    Code Implementation       :active, vd_code, 2025-01-06, 2025-03-15
     Documentation             :active, vd_doc, 2025-01-27, 2025-03-15
     Testing                   :vd_test, 2025-03-01, 2025-04-15
 
