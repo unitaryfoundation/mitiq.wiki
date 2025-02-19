@@ -3,8 +3,7 @@ A list of talks and events where Mitiq is being illustrated to the research comm
 ## 2025
 
 - February 7, 2025 - QuSoft Seminar, _"Quantum Error Mitigation: from theory to practice"_ by @natestemen [[slides](https://natestemen.github.io/qem-qusoft/)]
-- January 8, 2025 - by @nathanshammah
-- January 6, 2025 - by @farlab 
+- January 6, 2025 - University of Amsterdam, _"Quantum Error Mitigation & Mitiq"_ by @farlab [[slides](https://docs.google.com/presentation/d/19ysQQHQTbUZk7Y-_mhQehSeI9YrQ-qQ4PC6LlxnXAe8/)]
 
 ## 2024
 
