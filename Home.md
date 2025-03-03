@@ -14,18 +14,14 @@ gantt
     tickInterval 1month
 
     section Virtual Distillation
-    Code Implementation       :active, vd_code, 2025-01-06, 2025-03-15
-    Documentation             :active, vd_doc, 2025-01-27, 2025-03-15
-    Testing                   :vd_test, 2025-03-01, 2025-04-15
+    Code Implementation       :active, vd_code, 2025-01-06, 2025-04-01
+    Documentation             :active, vd_doc, 2025-01-27, 2025-04-01
+    Testing                   :vd_test, 2025-03-21, 2025-04-15
 
     section Probabilistic Error Amplification
-    Code Implementation      :active, pea_code, 2025-01-20, 2025-03-31
-    Documentation            :pea_docs, 2025-03-15, 2025-04-15
+    Code Implementation      :active, pea_code, 2025-01-20, 2025-04-30
+    Documentation            :pea_docs, 2025-04-10, 2025-04-30
     Testing                  :2025-04-01, 60d
-
-    section Resource Requirements
-    Scoping                  :rr_scope, 2025-03-01, 21d
-    Implementation           :60d
 
     section Shadows Revamp
     Capstone course          :2025-03-31, 10w
