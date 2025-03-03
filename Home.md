@@ -23,14 +23,15 @@ gantt
     Documentation            :pea_docs, 2025-04-10, 2025-04-30
     Testing                  :2025-04-01, 60d
 
+    section UCC
+    Ideating/Scoping        :active, 2025-03-01, 30d
+    Implementation          :2025-04-01, 8w
+
     section Shadows Revamp
     Capstone course          :2025-03-31, 10w
 
     section unitaryHACK
     hackathon                :2025-06-01, 15d
-
-    section New QEM technique
-    Planning                 :new_scope, 2025-07-01, 30d
 ```
 
 
