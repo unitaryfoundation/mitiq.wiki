@@ -22,7 +22,7 @@ Correction Codes"_ @Misty-W [[slides](https://docs.google.com/presentation/d/1Ae
 
 ## 2023
 - September 20, 2023 [IEEE Quantum Week Technical Paper Presentation](https://qce.quantum.ieee.org/2023/technical-papers-program/): _"Zero Noise Extrapolation on Logical Qubits by Scaling the Distance of Quantum Error Correction Codes"_, @Misty-W [[slides](https://docs.google.com/presentation/d/1c9PhGv8witH_wJ0EXKgwXw4tvF7bfLctpHELUiEYalA/edit?usp=sharing)]
-- September 18, 2023 IEEE Quantum Week Tutorial: [_"A Deep-dive into Mitiq, a Software Package for Error Mitigation on Noisy Quantum Computers_"](https://qce.quantum.ieee.org/2023/tutorials-program/#overview-tut08), @natestemen & @Misty-W, [[slides part 2](https://docs.google.com/presentation/d/17wy-cIIypWpxsHTaKztLIJMOXZhCZ29n2P010x9p_Uk/edit#slide=id.g2454a4e36e4_0_0)], [[notebooks](https://github.com/unitaryfund/mitiq-tutorial)]
+- September 18, 2023 IEEE Quantum Week Tutorial: [_"A Deep-dive into Mitiq, a Software Package for Error Mitigation on Noisy Quantum Computers_"](https://qce.quantum.ieee.org/2023/tutorials-program/#overview-tut08), @natestemen & @Misty-W, [[slides part 2](https://docs.google.com/presentation/d/17wy-cIIypWpxsHTaKztLIJMOXZhCZ29n2P010x9p_Uk/edit#slide=id.g2454a4e36e4_0_0)], [[notebooks](https://github.com/unitaryfoundation/mitiq-tutorial)]
 - September 17, 2023 IEEE Quantum Week Workshop: ["Practical quantum error correction and fault-tolerant quantum computing: a full-stack approach"](https://qce.quantum.ieee.org/2023/workshops-program/), _"Quantum Error Minimization"_ , @Misty-W, [[slides](https://docs.google.com/presentation/d/1d4xOt2ACp-CzkDPrAgmeSlN8qfNHq9o-K6jJTMcPoWg)]
 - June 4th, 2023 - [NISQAH Conference](https://nisqah2023.huji.ac.il/), _"Digital error mitigation techniques and software tools"_ @nathanshammah [video](https://www.youtube.com/watch?v=H8Bab_gBeaA&list=PL5gFcxvUTKgN5ko-K_yd9jUoKmXJKrwnt&index=8)
 - June 3rd, 2023 - [SQUID](https://www.quantumcoalition.io/squid2023), _"Quantum Error Mitigation with Mitiq and quantum software with Unitary Fund"_ @natestemen [[video](https://www.youtube.com/watch?v=aFPmktTtuRc)]
@@ -78,10 +78,10 @@ Current status and roadmap"*. @andreamari
 - September 9th, 2020: XaCC <> Mitiq @ ORNL.
 - September 1st, 2020: QuTiP qip devs.
 - August 27th, 2020: SchWARMA <> Mitiq @ APL, Johns Hopkins.
-- June 24th, 2020: [Mitiq Alpha Preview Interactive Workshop](https://github.com/unitaryfund/mitiq/wiki/Mitiq-alpha-preview:-remote-workshop).
+- June 24th, 2020: [Mitiq Alpha Preview Interactive Workshop](https://github.com/unitaryfoundation/mitiq/wiki/Mitiq-alpha-preview:-remote-workshop).
 
 ---
 
-Join the Mitiq community for discussions and questions on Unitary Fund's Discord server, in the `#mitiq` channel, at [discord.unitary.fund](http://discord.unitary.fund).
+Join the Mitiq community for discussions and questions on Unitary Foundation's Discord server, in the `#mitiq` channel, at [discord.unitary.foundation](http://discord.unitary.foundation).
 
-Should a date and event be added to the list? Are you and your research group interested in knowing more? Do not hesitate to get contact with the Unitary Labs team at [`info@unitary.fund`](mailto:info@unitary.fund).
+Should a date and event be added to the list? Are you and your research group interested in knowing more? Do not hesitate to get contact with the Unitary Labs team at [`info@unitary.foundation`](mailto:info@unitary.foundation).
