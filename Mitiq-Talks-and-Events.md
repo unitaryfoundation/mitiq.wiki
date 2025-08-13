@@ -4,6 +4,7 @@ A list of talks and events where Mitiq is being illustrated to the research comm
 
 - August 6, 2025 - BMW Quantum Seminar, _"An overview of Quantum Error Mitigation"_ by @natestemen
 - August 5, 2025 - Quantum@UW REU Seminar, _"Working with Noisy Quantum Hardware"_ by @natestemen
+- July 17, 2025 - [WERQSHOP](https://werq.shop/), _"The Mitiq Open Source Ecosystem"_ by @nathanshammah [[slides](https://werq.shop/talks/nathan-shammah/)]
 - July 10, 2025 - [SciPy 2025](https://www.scipy2025.scipy.org/), _"Noise-Resilient Quantum Computing with Python"_ by @natestemen [[video](https://www.youtube.com/watch?v=sUm-pQBMeXc)]
 - April 9, 2025 - Quantum Group @ UW Allen School, _"On Error Mitigation and its sample complexity"_ by @natestemen
 - February 7, 2025 - QuSoft Seminar, _"Quantum Error Mitigation: from theory to practice"_ by @natestemen [[slides](https://natestemen.github.io/qem-qusoft/)]
