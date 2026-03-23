@@ -4,37 +4,6 @@ Welcome to the mitiq wiki!
 
 **Objective**: Mitiq should be so effective that every quantum program should compile through mitiq.
 
-## Mitiq 2025 Roadmap
-
-```mermaid
-gantt
-    title 2025
-    dateFormat YYYY-MM-DD
-    axisFormat %b
-    tickInterval 1month
-
-    section Virtual Distillation
-    Code Implementation       :active, vd_code, 2025-01-06, 2025-04-01
-    Documentation             :active, vd_doc, 2025-01-27, 2025-04-01
-    Testing                   :vd_test, 2025-03-21, 2025-04-15
-
-    section Probabilistic Error Amplification
-    Code Implementation      :active, pea_code, 2025-01-20, 2025-04-30
-    Documentation            :pea_docs, 2025-04-10, 2025-04-30
-    Testing                  :2025-04-01, 60d
-
-    section UCC
-    Ideating/Scoping        :active, 2025-03-01, 30d
-    Implementation          :2025-04-01, 8w
-
-    section Shadows Revamp
-    Capstone course          :2025-03-31, 10w
-
-    section unitaryHACK
-    hackathon                :2025-06-01, 15d
-```
-
-
 ## Error mitigation techniques:
 
 ### Current
@@ -46,16 +15,21 @@ gantt
   - Learning-based PEC
 - Quantum subspace expansion (QSE)
 - Readout error mitigation (REM)
-- Robust shadow estimation (shadows)
 - Zero-Noise Extrapolation (ZNE)
+- Layerwise Richardson Extrapolation (LRE)
+
+#### Experimental
+
+- Probabilistic Error Amplification (PEA)
+- Twirled Readout Error eXtinction (TREX)
+- Virtual Distillation (VD)
+- Robust shadow estimation (shadows)
 
 ### Candidates
 
 - Equivalent Circuit Averaging: [#2265](https://github.com/unitaryfund/mitiq/issues/2265)
-- Layerwise Richardson Extrapolation: [#2223](https://github.com/unitaryfund/mitiq/issues/2223)
 - Tensor-network Error Mitigation: [#2197](https://github.com/unitaryfund/mitiq/issues/2197)
 - Debiasing/symmetrization/sharpening: [#1955](https://github.com/unitaryfund/mitiq/issues/1955)
-- Virtual Distillation: [#819](https://github.com/unitaryfund/mitiq/issues/819)
 - Noise-Extended Probabilistic Error Cancellation ([NEPEC](https://arxiv.org/abs/2108.02237))
 - Entanglement forging / circuit knitting
 
@@ -69,11 +43,8 @@ gantt
 - Qiskit
 - PennyLane
 - PyQuil
+- OpenQASM
 
-### Candidate
-
-- QuTiP
-- OpenPulse
 
 ## Talks
 - [List of Talks](https://github.com/unitaryfund/mitiq/wiki/Mitiq-Talks-and-Events).
